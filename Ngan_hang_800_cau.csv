@@ -1,0 +1,801 @@
+﻿ID,Nhóm,Kỹ năng,Câu hỏi,A,B,C,D,Đáp án,Giải thích
+A001,A,Idioms,It's raining ___ and dogs.,pigs,cats,birds,cows,B,It's raining cats and dogs = mưa như trút nước.
+A002,A,Idioms,"Good luck! ""Break a ___!""",neck,finger,leg,arm,C,Break a leg = chúc may mắn.
+A003,A,Idioms,He spilled the ___ about the surprise party.,rice,milk,soup,beans,D,spill the beans = để lộ bí mật.
+A004,A,Idioms,That exam was a piece of ___.,cake,bread,candy,fruit,A,a piece of cake = rất dễ.
+A005,A,Idioms,We need to ___ the ice at the party.,cut,break,crack,melt,B,break the ice = phá vỡ sự ngại ngùng.
+A006,A,Idioms,Don't ___ the bush; just tell me.,walk around,run around,beat around,hit around,C,beat around the bush = nói vòng vo.
+A007,A,Idioms,She is under the ___ today; she has a cold.,sky,rain,cloud,weather,D,under the weather = không khỏe.
+A008,A,Idioms,That phone costs an arm and a ___.,leg,hand,foot,eye,A,cost an arm and a leg = rất đắt.
+A009,A,Idioms,Let's call it a ___ and go home.,work,day,night,time,B,call it a day = dừng làm việc.
+A010,A,Idioms,He hit the nail on the ___.,wall,floor,head,hand,C,hit the nail on the head = nói đúng trọng tâm.
+A011,A,Idioms,"Once in a blue ___, she visits us.",sky,sea,star,moon,D,once in a blue moon = hiếm khi.
+A012,A,Idioms,He's on cloud ___ after winning.,nine,seven,ten,one,A,on cloud nine = cực kỳ hạnh phúc.
+A013,A,Idioms,You can't judge a book by its ___.,price,cover,title,size,B,Đừng đánh giá qua vẻ bề ngoài.
+A014,A,Idioms,We're in the same ___: both of us are broke.,ship,bus,boat,car,C,in the same boat = cùng hoàn cảnh.
+A015,A,Idioms,The new policy is a double-edged ___.,knife,blade,axe,sword,D,double-edged sword = con dao hai lưỡi.
+A016,A,Idioms,She is very generous: she has a heart of ___.,gold,silver,iron,glass,A,a heart of gold = tốt bụng.
+A017,A,Idioms,The old man kicked the ___ last year.,door,bucket,ball,can,B,kick the bucket = qua đời.
+A018,A,Idioms,I'm all ___; please continue.,hands,mouth,ears,eyes,C,all ears = chăm chú lắng nghe.
+A019,A,Idioms,That's the last ___! I'm leaving.,stick,leaf,brick,straw,D,the last straw = giọt nước tràn ly.
+A020,A,Idioms,You're pulling my ___; it can't be true.,leg,arm,hair,ear,A,pull someone's leg = trêu ai.
+A021,A,Idioms,We're not out of the ___ yet.,garden,woods,trees,forest,B,not out of the woods = chưa hết khó khăn.
+A022,A,Idioms,He got cold ___ before the speech.,toes,legs,feet,hands,C,get cold feet = chùn bước.
+A023,A,Idioms,Better late than ___.,early,ever,less,never,D,Thà muộn còn hơn không.
+A024,A,Idioms,Actions speak louder than ___.,words,voices,sounds,noises,A,Hành động hơn lời nói.
+A025,A,Idioms,The early bird catches the ___.,seed,worm,fish,bug,B,Trời cho ai sớm người đó hưởng.
+A026,A,Idioms,Don't put all your eggs in one ___.,bag,nest,basket,box,C,Đừng bỏ hết trứng vào một giỏ.
+A027,A,Idioms,He will never apologise; it will happen when pigs ___.,swim,run,sing,fly,D,when pigs fly = không bao giờ.
+A028,A,Idioms,It's no use crying over spilt ___.,milk,water,tea,juice,A,Đừng tiếc nuối chuyện đã rồi.
+A029,A,Idioms,She is the apple of her father's ___.,mind,eye,heart,hand,B,apple of one's eye = người được cưng chiều nhất.
+A030,A,Idioms,Let's kill two birds with one ___.,shot,hand,stone,arrow,C,kill two birds with one stone = một công đôi việc.
+A031,A,Idioms,He let the cat out of the ___ and ruined the surprise.,box,house,room,bag,D,let the cat out of the bag = tiết lộ bí mật.
+A032,A,Idioms,You decide now; the ball is in your ___.,court,hands,pocket,field,A,the ball is in your court = đến lượt bạn quyết định.
+A033,A,Idioms,Speak of the ___! Here he comes.,wind,devil,angel,king,B,Speak of the devil = vừa nhắc là tới.
+A034,A,Idioms,We'll cross that ___ when we come to it.,road,line,bridge,river,C,cross that bridge when we come to it = lúc đó tính sau.
+A035,A,Idioms,She is in hot ___ with her boss.,oil,soup,tea,water,D,in hot water = gặp rắc rối.
+A036,A,Idioms,He watches TV all day; he's a couch ___.,potato,tomato,carrot,bean,A,"couch potato = người lười, ngồi xem TV suốt."
+A037,A,Idioms,Losing that job was a blessing in ___.,clothes,disguise,secret,hiding,B,a blessing in disguise = trong cái rủi có cái may.
+A038,A,Idioms,Late again? That really adds insult to ___.,harm,hurt,injury,pain,C,add insult to injury = đổ thêm dầu vào lửa.
+A039,A,Idioms,I'm tired; I'll hit the ___ early.,grass,wood,sand,hay,D,hit the hay = đi ngủ.
+A040,A,Idioms,He went the extra ___ to help us.,mile,step,yard,inch,A,go the extra mile = nỗ lực thêm.
+A041,A,Phrasal verbs,We had to ___ the trip because of the storm. (cancel),call for,call off,call on,call up,B,call off = hủy.
+A042,A,Phrasal verbs,She ___ her grandmother; they have the same eyes. (resemble),takes in,takes up,takes after,takes off,C,take after = giống.
+A043,A,Phrasal verbs,I can't ___ this noise any longer. (tolerate),put off,put out,put on,put up with,D,put up with = chịu đựng.
+A044,A,Phrasal verbs,He ___ smoking last year. (stopped),gave up,gave in,gave out,gave away,A,give up = từ bỏ.
+A045,A,Phrasal verbs,Please ___ the form. (complete),fill on,fill in,fill up,fill off,B,fill in = điền vào.
+A046,A,Phrasal verbs,The plane ___ at 8 a.m. (left the ground),took in,took up,took off,took on,C,take off = cất cánh.
+A047,A,Phrasal verbs,We have run ___ of milk.,off,away,over,out,D,run out of = hết.
+A048,A,Phrasal verbs,He ___ the problem by himself. (solved),worked out,worked up,worked in,worked off,A,work out = giải quyết.
+A049,A,Phrasal verbs,I'll ___ you at the station at 6. (collect),pick at,pick up,pick out,pick on,B,pick up = đón.
+A050,A,Phrasal verbs,She ___ her coat because it was hot. (removed),got off,set off,took off,put off,C,take off = cởi ra.
+A051,A,Phrasal verbs,Please ___ the TV; it's too loud. (reduce volume),turn up,turn on,turn into,turn down,D,turn down = vặn nhỏ.
+A052,A,Phrasal verbs,They ___ a new business last year. (started),set up,set off,set in,set at,A,set up = thành lập.
+A053,A,Phrasal verbs,He ___ the offer. (refused),turned in,turned down,turned up,turned over,B,turn down = từ chối.
+A054,A,Phrasal verbs,The police will ___ the case. (investigate),look up,look for,look into,look after,C,look into = điều tra.
+A055,A,Phrasal verbs,She ___ the baby while her mother worked. (cared for),looked into,looked up,looked out,looked after,D,look after = chăm sóc.
+A056,A,Phrasal verbs,The meeting was ___ until Friday. (postponed),put off,put up,put in,put down,A,put off = hoãn.
+A057,A,Phrasal verbs,He ___ with his classmates well. (has a good relationship),gets by,gets along,gets over,gets off,B,get along with = hòa hợp.
+A058,A,Phrasal verbs,She is ___ a cold. (recovering from),getting at,getting by,getting over,getting off,C,get over = vượt qua/hồi phục.
+A059,A,Phrasal verbs,The bomb ___ at midnight. (exploded),went on,went into,went with,went off,D,go off = nổ.
+A060,A,Phrasal verbs,The firefighters ___ the fire quickly. (extinguished),put out,put up,put away,put on,A,put out = dập tắt.
+A061,A,Phrasal verbs,She ___ the answer in the dictionary. (searched for),looked on,looked up,looked after,looked into,B,look up = tra cứu.
+A062,A,Phrasal verbs,They ___ the old building. (demolished),pulled out,pulled in,pulled down,pulled up,C,pull down = phá dỡ.
+A063,A,Phrasal verbs,He ___ an excuse for being late. (invented),made out,made for,made off,made up,D,make up = bịa ra.
+A064,A,Phrasal verbs,I ___ my old friend on the street. (met by chance),ran into,ran out,ran off,ran away,A,run into = tình cờ gặp.
+A065,A,Phrasal verbs,The deal ___ because of a lack of money. (failed),fell down,fell through,fell off,fell out,B,fall through = thất bại.
+A066,A,Phrasal verbs,She ___ for her sick colleague. (substituted),filled up,filled with,filled in,filled out,C,fill in for = làm thay.
+A067,A,Phrasal verbs,Prices have ___ sharply this year. (increased),gone off,gone out,gone over,gone up,D,go up = tăng.
+A068,A,Phrasal verbs,We need to ___ our differences. (resolve),sort out,sort in,sort up,sort off,A,sort out = giải quyết.
+A069,A,Phrasal verbs,He ___ during the boring lecture. (fell asleep),dozed up,dozed off,dozed on,dozed out,B,doze off = ngủ gật.
+A070,A,Phrasal verbs,She ___ an important point in her speech. (mentioned),brought over,brought out,brought up,brought down,C,bring up = đề cập.
+A071,A,Phrasal verbs,I can't ___ what he means. (understand),figure up,figure in,figure on,figure out,D,figure out = hiểu ra.
+A072,A,Phrasal verbs,The company is ___ 50 new workers. (employing),taking on,taking off,taking over,taking out,A,take on = thuê thêm.
+A073,A,Phrasal verbs,He ___ his parents' business. (assumed control),took up,took over,took off,took out,B,take over = tiếp quản.
+A074,A,Phrasal verbs,It's time to ___ the meeting. (end),wrap on,wrap off,wrap up,wrap in,C,wrap up = kết thúc.
+A075,A,Phrasal verbs,We ___ at the hotel at noon. (registered on arrival),checked on,checked up,checked off,checked in,D,check in = làm thủ tục nhận phòng.
+A076,A,Phrasal verbs,You can ___ on me. (rely),count,take,hold,stand,A,count on = tin cậy.
+A077,A,Phrasal verbs,The thief ___ with the jewellery. (escaped),made for,made off,made up,made out,B,make off with = chuồn mất cùng.
+A078,A,Phrasal verbs,She ___ her fear of public speaking. (overcame),got in,got at,got over,got off,C,get over = vượt qua.
+A079,A,Phrasal verbs,The CEO ___ after the scandal. (resigned),stepped up,stepped in,stepped by,stepped down,D,step down = từ chức.
+A080,A,Phrasal verbs,The two brothers ___ over money. (quarrelled),fell out,fell for,fell off,fell in,A,fall out = cãi nhau.
+A081,A,Advanced vocabulary,The scientist made a ___ discovery. (very important),dubious,groundbreaking,ordinary,trivial,B,groundbreaking = đột phá.
+A082,A,Advanced vocabulary,His ___ remarks offended everyone. (lacking sensitivity),subtle,courteous,tactless,tactful,C,tactless = thiếu tế nhị.
+A083,A,Advanced vocabulary,She is known for her ___; she never wastes money.,generosity,extravagance,recklessness,frugality,D,frugality = tính tiết kiệm.
+A084,A,Advanced vocabulary,The evidence was ___ and convinced the jury.,irrefutable,flimsy,doubtful,vague,A,irrefutable = không thể bác bỏ.
+A085,A,Advanced vocabulary,The new law will ___ the problem. (make worse),mitigate,exacerbate,alleviate,resolve,B,exacerbate = làm trầm trọng thêm.
+A086,A,Advanced vocabulary,The doctor tried to ___ her pain. (make less severe),intensify,provoke,alleviate,aggravate,C,alleviate = làm dịu.
+A087,A,Advanced vocabulary,The region is ___ populated.,densely,heavily,richly,sparsely,D,sparsely = thưa thớt.
+A088,A,Advanced vocabulary,He was ___ to take the risk. (unwilling),reluctant,eager,keen,willing,A,reluctant = miễn cưỡng.
+A089,A,Advanced vocabulary,Her ___ attitude made it hard to work with her. (stubborn),cooperative,obstinate,flexible,amenable,B,obstinate = bướng bỉnh.
+A090,A,Advanced vocabulary,The situation is ___; it could change at any moment.,secure,steady,precarious,stable,C,precarious = bấp bênh.
+A091,A,Advanced vocabulary,The manager ___ the staff to work harder. (strongly encouraged),dissuaded,deterred,prevented,urged,D,urge = thúc giục.
+A092,A,Advanced vocabulary,The government decided to ___ new taxes. (introduce officially),impose,oppose,expose,compose,A,impose = áp đặt.
+A093,A,Advanced vocabulary,She has a ___ for languages. (natural talent),flap,flair,flaw,flame,B,flair = năng khiếu.
+A094,A,Advanced vocabulary,The two reports ___ each other. (disagree),support,reinforce,contradict,confirm,C,contradict = mâu thuẫn.
+A095,A,Advanced vocabulary,It's ___ that technology will change education. (certain to happen),avoidable,unlikely,doubtful,inevitable,D,inevitable = không thể tránh khỏi.
+A096,A,Advanced vocabulary,The festival ___ thousands of tourists every year.,draws,deters,rejects,avoids,A,draw = thu hút.
+A097,A,Advanced vocabulary,His ___ speech moved the audience to tears. (deeply moving),trivial,poignant,casual,dull,B,"poignant = sâu sắc, xúc động."
+A098,A,Advanced vocabulary,We should ___ the facts before judging. (examine closely),overlook,neglect,scrutinise,ignore,C,scrutinise = xem xét kỹ.
+A099,A,Advanced vocabulary,The company made a ___ profit this year. (considerable),negligible,minor,slight,substantial,D,substantial = đáng kể.
+A100,A,Advanced vocabulary,Her explanation was ___; nobody understood. (unclear),ambiguous,explicit,lucid,precise,A,ambiguous = mơ hồ.
+A101,A,Advanced vocabulary,"He gave an ___ answer, avoiding the question.",candid,evasive,direct,frank,B,evasive = lảng tránh.
+A102,A,Advanced vocabulary,The main ___ of the plan is its high cost. (disadvantage),advantage,asset,drawback,benefit,C,drawback = nhược điểm.
+A103,A,Advanced vocabulary,The two countries signed a ___ agreement. (benefiting both sides),rival,solitary,hostile,mutual,D,mutual = đôi bên.
+A104,A,Advanced vocabulary,It is ___ to wear a seatbelt. (required by law),compulsory,optional,voluntary,casual,A,compulsory = bắt buộc.
+A105,A,Advanced vocabulary,The teacher praised her ___ effort. (never giving up),reluctant,relentless,careless,halfhearted,B,relentless = không ngừng nghỉ.
+A106,A,Advanced vocabulary,The company aims to ___ costs. (reduce),boost,expand,curtail,inflate,C,curtail = cắt giảm.
+A107,A,Advanced vocabulary,The film received ___ reviews. (very positive),scathing,harsh,poor,glowing,D,glowing = nồng nhiệt.
+A108,A,Advanced vocabulary,The manager gave a ___ response. (immediate),prompt,delayed,tardy,slow,A,prompt = nhanh chóng.
+A109,A,Advanced vocabulary,I'm ___ to you for your help. (very grateful),hostile,indebted,resentful,indifferent,B,indebted = mang ơn.
+A110,A,Advanced vocabulary,The athlete showed great ___ after the injury. (ability to recover),fragility,doubt,resilience,weakness,C,resilience = khả năng phục hồi.
+A111,A,Advanced vocabulary,She is a ___ student; she works very carefully.,careless,sloppy,hasty,meticulous,D,meticulous = tỉ mỉ.
+A112,A,Advanced vocabulary,The speech was full of ___; nothing new was said. (overused phrases),clichés,insights,novelties,surprises,A,cliché = sáo ngữ.
+A113,A,Advanced vocabulary,The country faces a ___ of skilled workers. (lack),excess,shortage,surplus,abundance,B,shortage = sự thiếu hụt.
+A114,A,Advanced vocabulary,This rule is ___ to all students.,applicant,appliant,applicable,appliance,C,applicable = áp dụng được.
+A115,A,Advanced vocabulary,He firmly ___ the rumours. (proved false),spread,started,fuelled,refuted,D,refute = bác bỏ.
+A116,A,Advanced vocabulary,The charity relies on ___ from the public. (money given),donations,donors,donates,donated,A,donation = khoản quyên góp.
+A117,A,Advanced vocabulary,She felt ___ when she saw her old school. (sentimental about the past),furious,nostalgic,hostile,bored,B,nostalgic = hoài niệm.
+A118,A,Advanced vocabulary,The problem is ___; we can't solve it quickly. (complicated),simple,plain,intricate,trivial,C,intricate = phức tạp.
+A119,A,Advanced vocabulary,The old bridge is ___ and dangerous. (falling apart),brand-new,sturdy,pristine,dilapidated,D,dilapidated = đổ nát.
+A120,A,Advanced vocabulary,Her ___ comments hurt his feelings. (cruelly critical),scathing,flattering,gentle,mild,A,scathing = cay độc.
+A121,A,Inversion,Never ___ such a beautiful sunset.,did I saw,have I seen,I have seen,I saw,B,Never + trợ động từ + S + V.
+A122,A,Inversion,"Not only ___ late, but he also forgot the files.",arrived he,he did arrive,did he arrive,he arrived,C,Not only đứng đầu câu → đảo ngữ.
+A123,A,Inversion,Hardly ___ the house when it began to rain.,she had left,did she leave,she left,had she left,D,Hardly + had + S + V3 ... when.
+A124,A,Inversion,No sooner had he sat down ___ the phone rang.,than,when,then,that,A,No sooner ... than.
+A125,A,Inversion,Rarely ___ such kind people.,we do meet,do we meet,we meet,meet we,B,Rarely + trợ động từ + S + V.
+A126,A,Inversion,Little ___ that she was being watched.,knew she,she did know,did she know,she knew,C,Little + did + S + V.
+A127,A,Inversion,Only after the exam ___ how hard it was.,I realised,I did realise,realised I,did I realise,D,Only after ... + trợ động từ + S.
+A128,A,Inversion,Seldom ___ to the cinema these days.,do they go,they go,go they,they do go,A,Seldom + trợ động từ + S + V.
+A129,A,Inversion,Under no circumstances ___ the door.,you open,should you open,you should open,open you,B,Under no circumstances → đảo ngữ.
+A130,A,Inversion,Not until midnight ___ home.,got he,he did get,did he get,he got,C,Not until ... + trợ động từ + S.
+A131,A,Inversion,At no time ___ the rules.,she broke,broke she,she did break,did she break,D,At no time → đảo ngữ.
+A132,A,Inversion,On no account ___ late.,must you be,you must be,be you,you be must,A,On no account → đảo ngữ.
+A133,A,Inversion,Only when I called her ___ the truth.,she did tell me,did she tell me,she told me,told she me,B,Only when ... + trợ động từ + S.
+A134,A,Inversion,Scarcely had we arrived ___ it started to snow.,that,while,when,than,C,Scarcely had ... when.
+A135,A,Inversion,In no way ___ responsible.,I am,I do,do I,am I,D,In no way + be + S.
+A136,A,Inversion,So tired ___ that he fell asleep at once.,was he,he was,did he,he did,A,So + adj + be + S + that.
+A137,A,Inversion,Such ___ the noise that nobody could sleep.,had,was,were,did,B,Such + be + N + that.
+A138,A,Inversion,"Had I known the truth, ___ you.",would I tell,I told,I would have told,I will tell,C,Đảo ngữ loại 3.
+A139,A,Inversion,"Were he rich, ___ a big house.",he will buy,he bought,buying he,he would buy,D,Đảo ngữ loại 2: Were + S.
+A140,A,Inversion,"Should you need help, ___ me.",call,you call,calling,to call,A,"Should + S + V, mệnh lệnh."
+A141,A,Inversion,Not a single word ___ during the exam.,he did say,did he say,he said,said he,B,Not a single ... → đảo ngữ.
+A142,A,Inversion,Never before ___ so nervous.,she felt,did she felt,had she felt,she had felt,C,Never before + had + S + V3.
+A143,A,Inversion,Nowhere ___ such cheap prices.,you will find,find you,you find,will you find,D,Nowhere + trợ động từ + S + V.
+A144,A,Inversion,Only by working hard ___ succeed.,can you,you can,do you,you do,A,Only by + V-ing + trợ động từ + S.
+A145,A,Inversion,Barely ___ the room when the lights went out.,he entered,had he entered,he had entered,did he enter,B,Barely + had + S + V3 ... when.
+A146,A,Inversion,"I don't like spicy food, and ___ my sister.",either does,neither do,neither does,so does,C,Neither + trợ động từ + S.
+A147,A,Inversion,"Not only ___ clever, but she is also kind.",she is,does she,she does,is she,D,Not only + be + S.
+A148,A,Inversion,Little ___ I know that he was lying.,did,do,was,have,A,Little + did + S + V.
+A149,A,Inversion,Only in this way ___ solve the problem.,we do,can we,we can,do we,B,Only in this way + can + S.
+A150,A,Inversion,Not since 1990 ___ such a flood.,did the town seen,the town saw,has the town seen,the town has seen,C,Not since ... + has/have + S + V3.
+A151,A,Mixed conditionals,"If I had studied medicine, I ___ a doctor now.",would have been,will be,am,would be,D,Giả thiết quá khứ → kết quả hiện tại.
+A152,A,Mixed conditionals,"If she were more careful, she ___ the vase yesterday.",wouldn't have broken,wouldn't break,won't break,hadn't broken,A,Giả thiết hiện tại → kết quả quá khứ.
+A153,A,Mixed conditionals,"If he had taken the job, he ___ in London now.",lived,would be living,would have lived,will live,B,Quá khứ → hiện tại.
+A154,A,Mixed conditionals,"If I weren't afraid of flying, I ___ to Japan last year.",will go,had gone,would have gone,would go,C,Hiện tại → quá khứ.
+A155,A,Mixed conditionals,"If they had saved money, they ___ rich now.",would have been,will be,are,would be,D,Quá khứ → hiện tại.
+A156,A,Mixed conditionals,"If he were fitter, he ___ the race yesterday.",would have won,would win,will win,had won,A,Hiện tại → quá khứ.
+A157,A,Mixed conditionals,"If I hadn't eaten so much, I ___ sick now.",didn't feel,wouldn't feel,wouldn't have felt,won't feel,B,Quá khứ → hiện tại.
+A158,A,Mixed conditionals,"If she spoke French, she ___ the job last month.",will get,had got,would have got,would get,C,Hiện tại → quá khứ.
+A159,A,Mixed conditionals,"If we had left earlier, we ___ stuck in traffic now.",wouldn't have been,aren't,won't be,wouldn't be,D,Quá khứ → hiện tại.
+A160,A,Mixed conditionals,"If I were you, I ___ that mistake last week.",wouldn't have made,wouldn't make,won't make,hadn't made,A,Hiện tại → quá khứ.
+A161,A,Mixed conditionals,"If Tom were more honest, he ___ her the truth then.",told,would have told,would tell,will tell,B,Hiện tại → quá khứ.
+A162,A,Mixed conditionals,"If the weather hadn't been bad, we ___ at the beach now.",will lie,lie,would be lying,would have lain,C,Quá khứ → hiện tại.
+A163,A,Mixed conditionals,"If she had listened to advice, she ___ in trouble now.",wouldn't have been,isn't,won't be,wouldn't be,D,Quá khứ → hiện tại.
+A164,A,Mixed conditionals,"If I had a car, I ___ you to the airport yesterday.",would have taken,would take,will take,took,A,Hiện tại → quá khứ.
+A165,A,Mixed conditionals,"If he weren't so lazy, he ___ promoted last year.",had been,would have been,would be,will be,B,Hiện tại → quá khứ.
+A166,A,Mixed conditionals,"If they hadn't invested, they ___ poor today.",will be,are,would be,would have been,C,Quá khứ → hiện tại.
+A167,A,Mixed conditionals,"If I were brave, I ___ the dog last night.",would save,will save,saved,would have saved,D,Hiện tại → quá khứ.
+A168,A,Mixed conditionals,"If you had trained harder, you ___ stronger now.",would be,would have been,will be,are,A,Quá khứ → hiện tại.
+A169,A,Mixed conditionals,"If my parents hadn't moved, I ___ in this city now.",didn't live,wouldn't be living,wouldn't have lived,won't live,B,Quá khứ → hiện tại.
+A170,A,Mixed conditionals,"If I were good at maths, I ___ the test yesterday.",will pass,passed,would have passed,would pass,C,Hiện tại → quá khứ.
+A171,A,Inference,"""Tom looked at the empty fridge, sighed, and grabbed his keys."" What can we infer?",He is not hungry.,He is going to cook a big meal.,He is going to sleep.,He is going to buy food.,D,Tủ lạnh trống + cầm chìa khóa → đi mua đồ.
+A172,A,Inference,"""The lights were off and the door was locked when Lan arrived at the shop at 9 a.m."" What can we infer?",The shop was closed.,The shop was very busy.,It was already night.,The shop was being repaired.,A,"Cửa khóa, đèn tắt → tiệm chưa mở."
+A173,A,Inference,"""After reading the report, the manager frowned and asked everyone to stay."" What can we infer?",The manager was sleepy.,The manager was unhappy with the report.,The manager enjoyed the report.,The meeting was cancelled.,B,Cau mày → không hài lòng.
+A174,A,Inference,"""Nam's hands were shaking as he opened the envelope with his exam results."" How did he feel?",Sleepy,Proud,Nervous,Bored,C,Tay run → lo lắng.
+A175,A,Inference,"""The streets were empty, shops were closed, and fireworks filled the sky."" What is probably happening?",A normal working day,A storm,A power cut,A big festival night,D,"Pháo hoa, phố vắng → ngày lễ."
+A176,A,Inference,"""She apologised twice, but he still wouldn't look at her."" What can we infer?",He was still angry.,He did not hear her.,He forgave her.,He was shy.,A,Không nhìn → vẫn giận.
+A177,A,Inference,"""Despite the heavy rain, the stadium was full."" What can we infer?",The roof was open.,The fans were very enthusiastic.,The match was cancelled.,Few people liked football.,B,Mưa lớn vẫn đông → nhiệt tình.
+A178,A,Inference,"""He checked his watch, ran to the station, but the platform was empty."" What probably happened?",He arrived early.,The station was closed.,He missed the train.,He caught the train.,C,Sân ga vắng → lỡ tàu.
+A179,A,Inference,"""Minh's cheeks turned red when the teacher called his name."" How did he feel?",Angry,Sleepy,Relaxed,Embarrassed,D,Đỏ mặt → ngượng.
+A180,A,Inference,"""The restaurant has a three-hour waiting list every weekend."" What can we infer?",It is very popular.,It is cheap.,It is closed at weekends.,It has few tables.,A,Danh sách chờ dài → nổi tiếng.
+A181,A,Inference,"""Linda has studied Japanese for years, yet she still reads children's books in it."" What can we infer?",She stopped learning.,Her Japanese is probably still not advanced.,She is a native speaker.,She dislikes reading.,B,Đọc sách thiếu nhi → trình độ chưa cao.
+A182,A,Inference,"""No one clapped when the speaker finished."" What can we infer?",The audience was asleep.,The speaker was famous.,The audience was not impressed.,The speech was too short.,C,Không ai vỗ tay → không ấn tượng.
+A183,A,Inference,"""'I'd love to,' she said, 'but I have a mountain of homework.'"" What does she mean?",She has no homework.,She wants more homework.,She is angry.,She is declining the invitation.,D,Từ chối khéo.
+A184,A,Inference,"""Sales doubled after the company moved its shop online."" What can we infer?",Selling online helped the business.,The shop closed.,Prices went up.,Customers disliked the website.,A,Doanh số tăng sau khi lên mạng.
+A185,A,Inference,"""The coach said nothing as the players walked off the pitch."" What probably happened?",The coach was late.,The team lost.,The team won easily.,The match was cancelled.,B,Im lặng → thua trận.
+A186,A,Inference,"""He keeps a spare key under the plant pot, which everyone on the street knows about."" What can we infer?",He has lost his key.,He loves plants.,He is careless about security.,He lives alone.,C,Ai cũng biết chỗ giấu → thiếu cẩn thận.
+A187,A,Inference,"""The author's second novel received far fewer reviews than her first."" What can we infer?",The second novel was longer.,She stopped writing.,The first novel was banned.,The second novel attracted less attention.,D,Ít bài đánh giá → ít được chú ý.
+A188,A,Inference,"""The temperature dropped, so the children put on gloves and scarves."" What can we infer?",It became cold.,It was a hot day.,It was raining.,It was night.,A,"Đeo găng, khăn → trời lạnh."
+A189,A,Inference,"""Hoa smiled at every comment, yet she never spoke."" What kind of person is she?",Talkative,Shy,Rude,Aggressive,B,"Chỉ cười, không nói → nhút nhát."
+A190,A,Inference,"""By the time the ambulance arrived, the crowd had already helped the man."" What can we infer?",Nobody helped.,The man refused help.,People helped before the ambulance came.,The ambulance was early.,C,Đã giúp trước khi xe đến.
+A191,A,Inference,"""The more he practised, the less he worried about the competition."" What can we infer?",He stopped practising.,He lost the competition.,He disliked competitions.,Practice built his confidence.,D,Luyện nhiều → tự tin hơn.
+A192,A,Inference,"""The museum extended its opening hours after record visitor numbers."" What can we infer?",Many people visited.,The museum was losing money.,The museum closed.,There were fewer tourists.,A,Kéo dài giờ do khách đông.
+A193,A,Inference,"""She left the party early, claiming a headache, although she had been laughing all evening."" What can we infer?",She was the host.,Her excuse may not be true.,She was seriously ill.,She hated the party.,B,Cười cả tối nhưng đau đầu → lý do đáng ngờ.
+A194,A,Inference,"""The town's only factory closed last year, and many young people have since left."" What can we infer?",Young people like the town.,A new factory opened.,The closure caused young people to move away.,The town is growing.,C,Nhà máy đóng → người trẻ rời đi.
+A195,A,Inference,"""He took a taxi instead of the bus because the meeting started in ten minutes."" What can we infer?",He likes taxis.,The bus was free.,He was early.,He was in a hurry.,D,Còn 10 phút → vội.
+A196,A,Inference,"""The recipe calls for a pinch of salt, but she added a spoonful."" What will probably happen?",The dish may taste too salty.,The dish will be sweet.,The dish will be perfect.,The dish will be cold.,A,Thêm quá nhiều muối → mặn.
+A197,A,Inference,"""Everyone in the class got high marks except Nam, who sat quietly at the back."" What can we infer?",Nam was the teacher.,Nam probably got a low mark.,Nam was absent.,Nam got the highest mark.,B,Ngồi lặng lẽ → điểm thấp.
+A198,A,Inference,"""Her suitcase was full of sunscreen, sandals and swimsuits."" Where is she probably going?",A business meeting,A cold mountain,A hot beach destination,A ski resort,C,"Kem chống nắng, đồ bơi → biển."
+A199,A,Inference,"""The police found muddy footprints leading from the garden to the broken window."" What can we infer?",The window was broken from inside.,The garden was dry.,Nobody was in the house.,Someone probably entered through the window.,D,Dấu chân bùn dẫn vào cửa sổ.
+A200,A,Inference,"""After the new bike lanes opened, the number of cars in the centre dropped."" What can we infer?",More people cycled instead of driving.,More roads were built.,Bikes were banned.,The centre closed.,A,Làn xe đạp mới → giảm ô tô.
+B001,B,Conditionals,"If it rains tomorrow, we ___ at home.",stayed,will stay,stay,would stay,B,"Loại 1: If + hiện tại, will + V."
+B002,B,Conditionals,"If I ___ you, I would study harder.",will be,had been,were,am,C,Loại 2: giả định không có thật ở hiện tại.
+B003,B,Conditionals,"If she had studied, she ___ the exam.",would pass,will pass,passed,would have passed,D,"Loại 3: if + had V3, would have V3."
+B004,B,Conditionals,"If you heat water to 100°C, it ___.",boils,would boil,had boiled,boiling,A,Loại 0: sự thật hiển nhiên.
+B005,B,Conditionals,"Unless you hurry, you ___ the bus.",missed,will miss,won't miss,would have missed,B,Unless = if not; loại 1.
+B006,B,Conditionals,"If I ___ more money, I would buy a new laptop.",will have,would have,had,have,C,Loại 2.
+B007,B,Conditionals,"If they ___ earlier, they would have caught the train.",left,leave,would leave,had left,D,Loại 3.
+B008,B,Conditionals,What would you do if you ___ the lottery?,won,win,will win,had won,A,Loại 2.
+B009,B,Conditionals,"If he ___ harder, he will pass the exam.",would study,studies,studied,will study,B,Loại 1.
+B010,B,Conditionals,"If it ___ so cold, we would go swimming.",won't be,hadn't been,weren't,isn't,C,Loại 2.
+B011,B,Conditionals,I would have called you if I ___ your number.,had,have had,would have had,had had,D,Loại 3: had + V3.
+B012,B,Conditionals,"If you ___ to the party, you would have met her.",had come,came,come,would come,A,Loại 3.
+B013,B,Conditionals,"Provided that you ___ carefully, you will understand the lesson.",had listened,listen,listened,would listen,B,Provided that = if; loại 1.
+B014,B,Conditionals,"If she ___ so tired, she would go out with us.",hasn't been,wouldn't be,weren't,isn't,C,Loại 2.
+B015,B,Conditionals,We will go camping if the weather ___ fine.,will be,would be,were,is,D,Mệnh đề if loại 1 dùng hiện tại.
+B016,B,Conditionals,"If I ___ a bird, I would fly to you.",were,am,had been,will be,A,Loại 2 dùng were cho mọi ngôi.
+B017,B,Conditionals,She would be healthier if she ___ more exercise.,would do,did,does,will do,B,Loại 2.
+B018,B,Conditionals,"If you don't take an umbrella, you ___ wet.",got,had got,will get,would get,C,Loại 1.
+B019,B,Conditionals,"If he hadn't been late, he ___ the beginning of the film.",would see,will see,saw,would have seen,D,Loại 3.
+B020,B,Conditionals,"___ you need help, call me.",Should,Would,Did,Were,A,Đảo ngữ loại 1: Should + S + V.
+B021,B,Conditionals,"As long as you ___ the rules, you can use the library.",would follow,follow,will follow,followed,B,As long as = if; loại 1.
+B022,B,Conditionals,"If I ___ her address, I would write to her.",had known,will know,knew,know,C,Loại 2.
+B023,B,Conditionals,"If we ___ the bus, we would have arrived on time.",didn't miss,don't miss,wouldn't miss,hadn't missed,D,Loại 3.
+B024,B,Conditionals,She wouldn't be angry if you ___ on time every day.,came,come,will come,would come,A,Loại 2.
+B025,B,Conditionals,"If water reaches 0°C, it ___ into ice.",had turned,turns,would turn,turned,B,Loại 0.
+B026,B,Conditionals,You will pass the test if you ___ hard.,would work,had worked,work,worked,C,Loại 1.
+B027,B,Conditionals,"If I had known the truth, I ___ you.",would tell,will tell,told,would have told,D,Loại 3.
+B028,B,Conditionals,"If I ___ rich, I would travel around the world.",were,am,will be,had been,A,Loại 2.
+B029,B,Conditionals,"If the teacher ___ ill, the class will be cancelled.",had been,is,were,would be,B,Loại 1.
+B030,B,Conditionals,"Had she studied harder, she ___ the exam.",will pass,passed,would have passed,would pass,C,Đảo ngữ loại 3: Had + S + V3.
+B031,B,Conditionals,"If they ___ the match, they would celebrate.",win,will win,had won,won,D,Loại 2.
+B032,B,Conditionals,What will you do if you ___ the exam?,fail,failed,will fail,would fail,A,Loại 1.
+B033,B,Conditionals,"If you ___ in my position, what would you do?",will be,were,are,had been,B,Loại 2.
+B034,B,Conditionals,"If we recycle more, the planet ___ cleaner.",would have been,is being,will be,would be,C,Loại 1.
+B035,B,Conditionals,She would have bought the dress if it ___ cheaper.,was,were,is,had been,D,Loại 3.
+B036,B,Conditionals,"If he ___ me, I would answer.",called,calls,will call,had called,A,Loại 2.
+B037,B,Conditionals,"Suppose you ___ a million dollars, what would you buy?",had had,had,have,will have,B,Suppose = if; loại 2.
+B038,B,Conditionals,I wouldn't do that if I ___ you.,will be,had been,were,am,C,Loại 2.
+B039,B,Conditionals,"If it ___ tomorrow, the match will be postponed.",rained,would rain,will rain,rains,D,Loại 1.
+B040,B,Conditionals,"If you ___ the instructions carefully, you wouldn't have made mistakes.",had read,read,reads,would read,A,Loại 3.
+B041,B,Relative clauses,The man ___ lives next door is a doctor.,whom,who,which,whose,B,"who thay cho người, làm chủ ngữ."
+B042,B,Relative clauses,The book ___ I bought yesterday is interesting.,whose,where,which,who,C,which thay cho vật.
+B043,B,Relative clauses,That is the girl ___ father is a pilot.,who,which,whom,whose,D,whose chỉ sở hữu.
+B044,B,Relative clauses,This is the town ___ I was born.,where,which,who,when,A,where thay cho nơi chốn.
+B045,B,Relative clauses,I remember the day ___ we first met.,who,when,where,which,B,when thay cho thời gian.
+B046,B,Relative clauses,The woman to ___ I spoke was kind.,which,whose,whom,who,C,Sau giới từ dùng whom.
+B047,B,Relative clauses,The car ___ is parked outside is mine.,who,whose,where,which,D,which thay cho vật.
+B048,B,Relative clauses,He is the teacher ___ everyone admires.,whom,whose,where,when,A,whom làm tân ngữ chỉ người.
+B049,B,Relative clauses,The students ___ passed the exam were happy.,whom,who,whose,where,B,who làm chủ ngữ.
+B050,B,Relative clauses,The reason ___ she left is unknown.,where,who,why,when,C,why sau reason.
+B051,B,Relative clauses,"My friend, ___ lives in Da Nang, is visiting me.",that,whom,whose,who,D,Mệnh đề không xác định không dùng that.
+B052,B,Relative clauses,"Hanoi, ___ is the capital of Vietnam, is a big city.",which,that,who,where,A,Mệnh đề không xác định: which.
+B053,B,Relative clauses,The house ___ roof is red belongs to my uncle.,where,whose,which,who,B,whose + danh từ.
+B054,B,Relative clauses,Everything ___ he said was true.,whose,whom,that,who,C,Sau everything dùng that.
+B055,B,Relative clauses,The boy ___ I met yesterday is my cousin.,whose,which,where,whom,D,whom làm tân ngữ chỉ người.
+B056,B,Relative clauses,Is this the pen ___ you were looking for?,which,who,whose,where,A,which thay cho vật.
+B057,B,Relative clauses,"She has two sisters, ___ are teachers.",both whom,both of whom,both of who,both of which,B,both of whom cho người.
+B058,B,Relative clauses,The shop ___ I bought this shirt is closed.,who,whose,where,which,C,where thay cho nơi chốn.
+B059,B,Relative clauses,Anyone ___ wants to join the club should sign here.,whom,whose,which,who,D,who làm chủ ngữ chỉ người.
+B060,B,Relative clauses,The film about ___ we talked was great.,which,who,whom,whose,A,Giới từ + which cho vật.
+B061,B,Relative clauses,The people ___ live in this area are friendly.,where,who,which,whose,B,who thay cho người.
+B062,B,Relative clauses,I have a friend ___ brother is a singer.,which,whom,whose,who,C,whose chỉ sở hữu.
+B063,B,Relative clauses,This is the best film ___ I have ever seen.,who,whose,where,that,D,Sau so sánh nhất dùng that.
+B064,B,Relative clauses,The woman ___ is wearing a red dress is my aunt.,who,whom,whose,which,A,who làm chủ ngữ.
+B065,B,Relative clauses,Do you know the man ___ is standing there?,which,who,whom,whose,B,who làm chủ ngữ.
+B066,B,Relative clauses,The hotel ___ we stayed was expensive.,whose,who,where,which,C,where thay cho nơi chốn.
+B067,B,Relative clauses,The man ___ car was stolen called the police.,who,which,whom,whose,D,whose + danh từ.
+B068,B,Relative clauses,"Tom, ___ I met at the party, is a musician.",whom,whose,which,where,A,whom làm tân ngữ.
+B069,B,Relative clauses,The song ___ she sang was beautiful.,where,which,who,whose,B,which thay cho vật.
+B070,B,Relative clauses,The year ___ he was born was 2008.,who,whose,when,where,C,when thay cho thời gian.
+B071,B,Relative clauses,She bought a dress ___ was very expensive.,who,whose,where,which,D,which thay cho vật.
+B072,B,Relative clauses,The girl ___ next to me is my classmate.,sitting,who sitting,sit,sitted,A,Rút gọn mệnh đề quan hệ chủ động: V-ing.
+B073,B,Relative clauses,The books ___ in the library are old.,keeps,kept,keeping,keep,B,Rút gọn mệnh đề bị động: V3.
+B074,B,Relative clauses,The man ___ near the window is my father.,stand,stands,standing,who standing,C,Rút gọn: V-ing.
+B075,B,Relative clauses,That is the village ___ my grandparents live.,who,whose,whom,where,D,where thay cho nơi chốn.
+B076,B,Relative clauses,"Mr Lam, ___ daughter is my classmate, is a lawyer.",whose,who,whom,which,A,whose chỉ sở hữu.
+B077,B,Relative clauses,All ___ glitters is not gold.,where,that,who,whose,B,Sau all dùng that.
+B078,B,Relative clauses,The first person ___ arrived was Nam.,whose,where,who,whom,C,who làm chủ ngữ.
+B079,B,Relative clauses,"He gave me a gift, ___ surprised me.",who,whom,whose,which,D,which thay cho cả mệnh đề trước.
+B080,B,Relative clauses,The place ___ we had lunch was crowded.,where,who,whose,whom,A,where thay cho nơi chốn.
+B081,B,Reported speech,"She said, ""I am tired."" → She said that she ___ tired.",had been,was,is,were,B,Lùi thì: hiện tại → quá khứ.
+B082,B,Reported speech,"He said, ""I will help you."" → He said he ___ help me.",can,had,would,will,C,will → would.
+B083,B,Reported speech,"""I live in Hue,"" she said. → She said she ___ in Hue.",lives,live,has lived,lived,D,Hiện tại đơn → quá khứ đơn.
+B084,B,Reported speech,"""Where do you live?"" he asked me. → He asked me where I ___.",lived,do live,live,did live,A,"Câu hỏi gián tiếp: không đảo ngữ, lùi thì."
+B085,B,Reported speech,"""Did you finish?"" she asked. → She asked ___ I had finished.",where,if,that,what,B,Yes/No question → if/whether.
+B086,B,Reported speech,"""Don't be late,"" the teacher said. → The teacher told us ___ late.",to not being,not be,not to be,don't be,C,Phủ định mệnh lệnh: not to V.
+B087,B,Reported speech,"""Open the window,"" he said to me. → He told me ___ the window.",opened,open,opening,to open,D,Mệnh lệnh: told + O + to V.
+B088,B,Reported speech,"""I have finished my work,"" Tom said. → Tom said that he ___ his work.",had finished,has finished,would finish,finishes,A,Hiện tại hoàn thành → quá khứ hoàn thành.
+B089,B,Reported speech,"""We are playing football now,"" they said. → They said they ___ football then.",had played,were playing,are playing,play,B,Hiện tại tiếp diễn → quá khứ tiếp diễn.
+B090,B,Reported speech,"""I saw him yesterday,"" she said. → She said she had seen him ___.",tomorrow,next day,the day before,yesterday,C,yesterday → the day before.
+B091,B,Reported speech,"""I'll come tomorrow,"" he said. → He said he would come ___.",tomorrow,yesterday,today,the next day,D,tomorrow → the next day.
+B092,B,Reported speech,"""Can you swim?"" he asked her. → He asked her ___ swim.",if she could,can she,that she can,if can she,A,can → could; không đảo ngữ.
+B093,B,Reported speech,"""What are you doing?"" she asked. → She asked me what I ___.",do,was doing,am doing,were doing,B,Lùi thì và đổi ngôi.
+B094,B,Reported speech,"""I must go now,"" he said. → He said he ___ go then.",will,have to,had to,has to,C,must → had to.
+B095,B,Reported speech,"She said, ""I have never been to Paris."" → She said she ___ been to Paris.",has never,never,would never,had never,D,Lùi thì: has/have → had.
+B096,B,Reported speech,"""Please sit down,"" the man said to us. → The man asked us ___ down.",to sit,sit,sat,sitting,A,asked + O + to V.
+B097,B,Reported speech,"""Why didn't you call me?"" she asked him. → She asked him why he ___ her.",won't call,hadn't called,hasn't called,doesn't call,B,Quá khứ đơn → quá khứ hoàn thành.
+B098,B,Reported speech,"""I am going to travel next week,"" he said. → He said he ___ travel the following week.",will,goes to,was going to,is going to,C,am going to → was going to.
+B099,B,Reported speech,"""Are you happy?"" Mum asked me. → Mum asked me ___ happy.",am I,that I am,if was I,if I was,D,Yes/No question → if + S + V lùi thì.
+B100,B,Reported speech,"""I don't know the answer,"" he said. → He said he ___ know the answer.",didn't,doesn't,hasn't,won't,A,Hiện tại đơn phủ định → didn't.
+B101,B,Reported speech,"""How old are you?"" she asked me. → She asked me how old I ___.",will be,was,am,were,B,Lùi thì.
+B102,B,Reported speech,"He said to me, ""You look tired."" → He told me that I ___ tired.",am looking,will look,looked,look,C,Lùi thì.
+B103,B,Reported speech,"""Let's go swimming,"" he said. → He suggested ___ swimming.",to go,go,went,going,D,suggest + V-ing.
+B104,B,Reported speech,"""I'm sorry I'm late,"" she said. → She apologised ___ late.",for being,to be,being,for be,A,apologise for + V-ing.
+B105,B,Reported speech,"""You should see a doctor,"" he said to me. → He advised me ___ a doctor.",saw,to see,seeing,see,B,advise + O + to V.
+B106,B,Reported speech,"""I didn't take your pen,"" he said. → He denied ___ my pen.",take,took,taking,to take,C,deny + V-ing.
+B107,B,Reported speech,"""I'll lend you some money,"" he said. → He promised ___ me some money.",lending,lend,lent,to lend,D,promise + to V.
+B108,B,Reported speech,"""Would you like some tea?"" she asked. → She offered ___ some tea.",me,to me,for me,I,A,offer + O + something.
+B109,B,Reported speech,"""Don't touch it!"" she said to him. → She warned him ___ it.",not touch,not to touch,don't touch,to not touching,B,warn + O + not to V.
+B110,B,Reported speech,"""I think you are right,"" he said to me. → He said that he ___ I was right.",is thinking,has thought,thought,thinks,C,Lùi thì.
+B111,B,Reported speech,"""When will the train arrive?"" he asked. → He asked when the train ___.",will arrive,arrives,arrived,would arrive,D,will → would.
+B112,B,Reported speech,"""It is raining,"" she said. → She said it ___.",was raining,is raining,rained,were raining,A,Hiện tại tiếp diễn → quá khứ tiếp diễn.
+B113,B,Reported speech,"""I've lost my keys,"" he said. → He said he ___ his keys.",loses,had lost,has lost,would lose,B,Hiện tại hoàn thành → quá khứ hoàn thành.
+B114,B,Reported speech,"""We went to Da Lat last summer,"" they said. → They said they ___ to Da Lat the previous summer.",go,will go,had gone,have gone,C,Quá khứ đơn → quá khứ hoàn thành.
+B115,B,Reported speech,"""Who is that man?"" she asked. → She asked who that man ___.",is,were,be,was,D,Lùi thì.
+B116,B,Reported speech,"""Shut up!"" he shouted to me. → He told me ___.",to shut up,shut up,shutting up,that shut up,A,told + O + to V.
+B117,B,Reported speech,"""I always get up early,"" she said. → She said she always ___ up early.",will get,got,gets,has got,B,Lùi thì.
+B118,B,Reported speech,"""Is it far?"" he asked. → He asked ___ far.",that it is,if is it,if it was,was it,C,Câu hỏi Yes/No gián tiếp.
+B119,B,Reported speech,"""I'll call you tonight,"" she said. → She said she would call me ___.",tonight,this night,every night,that night,D,tonight → that night.
+B120,B,Reported speech,"""Where did you put my book?"" he asked. → He asked me where I ___ his book.",had put,did put,have put,will put,A,Quá khứ đơn → quá khứ hoàn thành.
+B121,B,Fixed phrases,We need to ___ a decision soon.,give,make,do,get,B,make a decision.
+B122,B,Fixed phrases,She always ___ attention to the teacher.,does,takes,pays,makes,C,pay attention to.
+B123,B,Fixed phrases,Let's ___ a break for ten minutes.,do,make,keep,take,D,take a break.
+B124,B,Fixed phrases,He is looking forward ___ the holiday.,to,for,at,on,A,look forward to.
+B125,B,Fixed phrases,I'm fed up ___ this weather.,on,with,about,at,B,be fed up with.
+B126,B,Fixed phrases,She takes care ___ her little brother.,with,at,of,about,C,take care of.
+B127,B,Fixed phrases,We should ___ our best to win.,make,take,get,do,D,do one's best.
+B128,B,Fixed phrases,Please ___ me a favour.,do,make,take,have,A,do someone a favour.
+B129,B,Fixed phrases,He's very good ___ playing chess.,with,at,in,on,B,be good at.
+B130,B,Fixed phrases,It's about ___ to go home.,moment,chance,time,hour,C,It's about time + to V.
+B131,B,Fixed phrases,They ___ a lot of money on clothes.,use,take,cost,spend,D,spend money on.
+B132,B,Fixed phrases,It took me two hours ___ the report.,to finish,finishing,finish,for finish,A,It takes + O + time + to V.
+B133,B,Fixed phrases,Mai is afraid ___ spiders.,at,of,from,about,B,be afraid of.
+B134,B,Fixed phrases,The meeting was cancelled ___ the bad weather.,although,so,because of,because,C,because of + cụm danh từ.
+B135,B,Fixed phrases,"___ the rain, we went out.",Although,Because,However,Despite,D,Despite + cụm danh từ.
+B136,B,Fixed phrases,I'd rather ___ at home tonight.,stay,to stay,staying,stayed,A,would rather + V.
+B137,B,Fixed phrases,She was ___ tears when she heard the news.,by,in,on,with,B,in tears.
+B138,B,Fixed phrases,We're running ___ time.,away from,down,out of,off,C,run out of.
+B139,B,Fixed phrases,"I'm sorry, I didn't do it ___ purpose.",by,with,at,on,D,on purpose.
+B140,B,Fixed phrases,It's up ___ you to decide.,to,for,at,with,A,It's up to you.
+B141,B,Fixed phrases,They arrived ___ the airport early.,on,at,in,to,B,arrive at + nơi nhỏ.
+B142,B,Fixed phrases,He is famous ___ his paintings.,with,about,for,of,C,be famous for.
+B143,B,Fixed phrases,She is married ___ a doctor.,with,by,for,to,D,be married to.
+B144,B,Fixed phrases,He insisted ___ paying the bill.,on,in,to,at,A,insist on + V-ing.
+B145,B,Fixed phrases,Thank you ___ your help.,of,for,about,to,B,thank you for.
+B146,B,Fixed phrases,I'm interested ___ learning Japanese.,on,for,in,at,C,be interested in.
+B147,B,Fixed phrases,We have been friends ___ ages.,since,during,from,for,D,for + khoảng thời gian.
+B148,B,Fixed phrases,I'll call you as soon as I ___ home.,get,will get,got,am getting,A,Mệnh đề thời gian tương lai dùng hiện tại.
+B149,B,Fixed phrases,"___ all, I think you're right.",On,After,At,In,B,After all = rốt cuộc/dù sao.
+B150,B,Fixed phrases,He ___ her a compliment on her dress.,took,had,paid,did,C,pay a compliment.
+B151,B,Fixed phrases,"___ the way, where is the bank?",On,In,At,By,D,By the way = nhân tiện.
+B152,B,Fixed phrases,I prefer tea ___ coffee.,to,than,over,from,A,prefer A to B.
+B153,B,Fixed phrases,She is very proud ___ her son.,at,of,in,with,B,be proud of.
+B154,B,Fixed phrases,We should ___ a plan before starting.,take,get,make,do,C,make a plan.
+B155,B,Fixed phrases,It's safe ___ say that online learning is useful.,for,in,at,to,D,It's safe to say...
+B156,B,Fixed phrases,"He was late, but ___ he was calm.",still,already,ever,never,A,still = vẫn.
+B157,B,Fixed phrases,Mai is ___ of the best students in my class.,any,one,some,each,B,one of the + số nhiều.
+B158,B,Fixed phrases,There is ___ a few days left before the exam.,nothing,neither,only,none,C,only a few.
+B159,B,Fixed phrases,It is no ___ complaining; nothing will change.,help,need,value,use,D,It's no use + V-ing.
+B160,B,Fixed phrases,I look forward to ___ you soon.,seeing,see,saw,seen,A,look forward to + V-ing.
+B161,B,Passive voice,The window ___ by the boy yesterday.,were broken,was broken,broke,is broken,B,Quá khứ bị động: was/were + V3.
+B162,B,Passive voice,The letter ___ by my father yesterday.,is written,were written,was written,wrote,C,Quá khứ bị động: was/were + V3.
+B163,B,Passive voice,The cake ___ by my mother yesterday.,made,is made,were made,was made,D,Quá khứ bị động: was/were + V3.
+B164,B,Passive voice,The song ___ by the students yesterday.,was sung,sang,is sung,were sung,A,Quá khứ bị động: was/were + V3.
+B165,B,Passive voice,The picture ___ by Lan yesterday.,were drawn,was drawn,drew,is drawn,B,Quá khứ bị động: was/were + V3.
+B166,B,Passive voice,The room ___ by the maid yesterday.,is cleaned,were cleaned,was cleaned,cleaned,C,Quá khứ bị động: was/were + V3.
+B167,B,Passive voice,The door ___ by the guard yesterday.,opened,is opened,were opened,was opened,D,Quá khứ bị động: was/were + V3.
+B168,B,Passive voice,The car ___ by Nam yesterday.,was washed,washed,is washed,were washed,A,Quá khứ bị động: was/were + V3.
+B169,B,Passive voice,The bike ___ by my brother yesterday.,were ridden,was ridden,rode,is ridden,B,Quá khứ bị động: was/were + V3.
+B170,B,Passive voice,The dinner ___ by my aunt yesterday.,is cooked,were cooked,was cooked,cooked,C,Quá khứ bị động: was/were + V3.
+B171,B,Passive voice,The gift ___ by the guest yesterday.,brought,is brought,were brought,was brought,D,Quá khứ bị động: was/were + V3.
+B172,B,Passive voice,The film ___ by the whole class yesterday.,was watched,watched,is watched,were watched,A,Quá khứ bị động: was/were + V3.
+B173,B,Passive voice,The bag ___ by my sister yesterday.,were bought,was bought,bought,is bought,B,Quá khứ bị động: was/were + V3.
+B174,B,Passive voice,The lesson ___ by Mr Hung yesterday.,is taught,were taught,was taught,taught,C,Quá khứ bị động: was/were + V3.
+B175,B,Passive voice,The cheese ___ by the mouse yesterday.,ate,is eaten,were eaten,was eaten,D,Quá khứ bị động: was/were + V3.
+B176,B,Passive voice,The game ___ by the children yesterday.,was played,played,is played,were played,A,Quá khứ bị động: was/were + V3.
+B177,B,Passive voice,The report ___ by the team yesterday.,were finished,was finished,finished,is finished,B,Quá khứ bị động: was/were + V3.
+B178,B,Passive voice,The money ___ by a thief yesterday.,is stolen,were stolen,was stolen,stole,C,Quá khứ bị động: was/were + V3.
+B179,B,Passive voice,The tree ___ by the students yesterday.,planted,is planted,were planted,was planted,D,Quá khứ bị động: was/were + V3.
+B180,B,Passive voice,The wall ___ by the workers yesterday.,was painted,painted,is painted,were painted,A,Quá khứ bị động: was/were + V3.
+B181,B,Passive voice,The window ___ by the boy every day.,has broken,is broken,breaks,are broken,B,Hiện tại bị động: is/are + V3.
+B182,B,Passive voice,The letter ___ by my father every day.,are written,has written,is written,writes,C,Hiện tại bị động: is/are + V3.
+B183,B,Passive voice,The cake ___ by my mother every day.,makes,are made,has made,is made,D,Hiện tại bị động: is/are + V3.
+B184,B,Passive voice,The song ___ by the students every day.,is sung,sings,are sung,has sung,A,Hiện tại bị động: is/are + V3.
+B185,B,Passive voice,The picture ___ by Lan every day.,has drawn,is drawn,draws,are drawn,B,Hiện tại bị động: is/are + V3.
+B186,B,Passive voice,The room ___ by the maid every day.,are cleaned,has cleaned,is cleaned,cleans,C,Hiện tại bị động: is/are + V3.
+B187,B,Passive voice,The door ___ by the guard every day.,opens,are opened,has opened,is opened,D,Hiện tại bị động: is/are + V3.
+B188,B,Passive voice,The car ___ by Nam every day.,is washed,washes,are washed,has washed,A,Hiện tại bị động: is/are + V3.
+B189,B,Passive voice,The bike ___ by my brother every day.,has ridden,is ridden,rides,are ridden,B,Hiện tại bị động: is/are + V3.
+B190,B,Passive voice,The dinner ___ by my aunt every day.,are cooked,has cooked,is cooked,cooks,C,Hiện tại bị động: is/are + V3.
+B191,B,Passive voice,The gift ___ by the guest every day.,brings,are brought,has brought,is brought,D,Hiện tại bị động: is/are + V3.
+B192,B,Passive voice,The film ___ by the whole class every day.,is watched,watches,are watched,has watched,A,Hiện tại bị động: is/are + V3.
+B193,B,Passive voice,The bag ___ by my sister every day.,has bought,is bought,buys,are bought,B,Hiện tại bị động: is/are + V3.
+B194,B,Passive voice,The lesson ___ by Mr Hung every day.,are taught,has taught,is taught,teaches,C,Hiện tại bị động: is/are + V3.
+B195,B,Passive voice,The cheese ___ by the mouse every day.,eats,are eaten,has eaten,is eaten,D,Hiện tại bị động: is/are + V3.
+B196,B,Passive voice,The game ___ by the children every day.,is played,plays,are played,has played,A,Hiện tại bị động: is/are + V3.
+B197,B,Passive voice,The report ___ by the team every day.,has finished,is finished,finishes,are finished,B,Hiện tại bị động: is/are + V3.
+B198,B,Passive voice,The money ___ by a thief every day.,are stolen,has stolen,is stolen,steals,C,Hiện tại bị động: is/are + V3.
+B199,B,Passive voice,The tree ___ by the students every day.,plants,are planted,has planted,is planted,D,Hiện tại bị động: is/are + V3.
+B200,B,Passive voice,The wall ___ by the workers every day.,is painted,paints,are painted,has painted,A,Hiện tại bị động: is/are + V3.
+C001,C,Từ vựng theo Unit,[Unit 1 Family life] Nghĩa của từ “chore” là gì?,cộng đồng,việc nhà,môi trường sống,tình nguyện viên,B,chore = việc nhà
+C002,C,Từ vựng theo Unit,[Unit 1 Family life] Nghĩa của từ “household” là gì?,bền vững,tuyệt chủng,hộ gia đình,mạnh mẽ,C,household = hộ gia đình
+C003,C,Từ vựng theo Unit,[Unit 1 Family life] Nghĩa của từ “breadwinner” là gì?,tổ chức,rác thải,buổi hòa nhạc,trụ cột kinh tế,D,breadwinner = trụ cột kinh tế
+C004,C,Từ vựng theo Unit,[Unit 1 Family life] Nghĩa của từ “responsibility” là gì?,trách nhiệm,thiết bị,cộng đồng,giảm,A,responsibility = trách nhiệm
+C005,C,Từ vựng theo Unit,[Unit 1 Family life] Nghĩa của từ “generation” là gì?,năng lượng,thế hệ,khí hậu,từ thiện,B,generation = thế hệ
+C006,C,Từ vựng theo Unit,[Unit 1 Family life] Nghĩa của từ “routine” là gì?,môi trường sống,trách nhiệm,thói quen hằng ngày,tiện lợi,C,routine = thói quen hằng ngày
+C007,C,Từ vựng theo Unit,[Unit 2 Humans & environment] Nghĩa của từ “habitat” là gì?,kỹ năng,giới tính,lời bài hát,môi trường sống,D,habitat = môi trường sống
+C008,C,Từ vựng theo Unit,[Unit 2 Humans & environment] Nghĩa của từ “species” là gì?,loài,phát minh,quyền,rừng nhiệt đới,A,species = loài
+C009,C,Từ vựng theo Unit,[Unit 2 Humans & environment] Nghĩa của từ “extinct” là gì?,vô gia cư,tuyệt chủng,thí nghiệm,lời bài hát,B,extinct = tuyệt chủng
+C010,C,Từ vựng theo Unit,[Unit 2 Humans & environment] Nghĩa của từ “pollution” là gì?,tái chế,hướng dẫn viên,ô nhiễm,phát minh,C,pollution = ô nhiễm
+C011,C,Từ vựng theo Unit,[Unit 2 Humans & environment] Nghĩa của từ “nature” là gì?,giới tính,hộ gia đình,toàn cầu,thiên nhiên,D,nature = thiên nhiên
+C012,C,Từ vựng theo Unit,[Unit 2 Humans & environment] Nghĩa của từ “wildlife” là gì?,động vật hoang dã,mạnh mẽ,nhà soạn nhạc,năng lượng,A,wildlife = động vật hoang dã
+C013,C,Từ vựng theo Unit,[Unit 3 Music] Nghĩa của từ “melody” là gì?,khám phá,giai điệu,toàn cầu,giảm,B,melody = giai điệu
+C014,C,Từ vựng theo Unit,[Unit 3 Music] Nghĩa của từ “lyrics” là gì?,thiết bị,bình đẳng,lời bài hát,trụ cột kinh tế,C,lyrics = lời bài hát
+C015,C,Từ vựng theo Unit,[Unit 3 Music] Nghĩa của từ “concert” là gì?,thế hệ,năng lượng,rừng nhiệt đới,buổi hòa nhạc,D,concert = buổi hòa nhạc
+C016,C,Từ vựng theo Unit,[Unit 3 Music] Nghĩa của từ “instrument” là gì?,nhạc cụ,trách nhiệm,khán giả,giai điệu,A,instrument = nhạc cụ
+C017,C,Từ vựng theo Unit,[Unit 3 Music] Nghĩa của từ “composer” là gì?,hướng dẫn viên,nhà soạn nhạc,tái chế,thế hệ,B,composer = nhà soạn nhạc
+C018,C,Từ vựng theo Unit,[Unit 3 Music] Nghĩa của từ “audience” là gì?,hàng xóm,phát minh,khán giả,sự hợp tác,C,audience = khán giả
+C019,C,Từ vựng theo Unit,[Unit 4 Community] Nghĩa của từ “volunteer” là gì?,khán giả,hàng xóm,hỗ trợ,tình nguyện viên,D,volunteer = tình nguyện viên
+C020,C,Từ vựng theo Unit,[Unit 4 Community] Nghĩa của từ “donate” là gì?,quyên góp,trụ cột kinh tế,nhà soạn nhạc,tái chế,A,donate = quyên góp
+C021,C,Từ vựng theo Unit,[Unit 4 Community] Nghĩa của từ “charity” là gì?,vô gia cư,từ thiện,kỹ năng,kỹ thuật số,B,charity = từ thiện
+C022,C,Từ vựng theo Unit,[Unit 4 Community] Nghĩa của từ “homeless” là gì?,quyên góp,việc nhà,vô gia cư,khán giả,C,homeless = vô gia cư
+C023,C,Từ vựng theo Unit,[Unit 4 Community] Nghĩa của từ “neighbour” là gì?,khoảng cách,rác thải,sự hợp tác,hàng xóm,D,neighbour = hàng xóm
+C024,C,Từ vựng theo Unit,[Unit 4 Community] Nghĩa của từ “community” là gì?,cộng đồng,rừng nhiệt đới,năng lượng,toàn cầu,A,community = cộng đồng
+C025,C,Từ vựng theo Unit,[Unit 5 Inventions] Nghĩa của từ “invention” là gì?,khí hậu,phát minh,thế hệ,hộ gia đình,B,invention = phát minh
+C026,C,Từ vựng theo Unit,[Unit 5 Inventions] Nghĩa của từ “device” là gì?,môi trường sống,giới tính,thiết bị,buổi hòa nhạc,C,device = thiết bị
+C027,C,Từ vựng theo Unit,[Unit 5 Inventions] Nghĩa của từ “discover” là gì?,kỹ năng,bình đẳng,giảm,khám phá,D,discover = khám phá
+C028,C,Từ vựng theo Unit,[Unit 5 Inventions] Nghĩa của từ “powerful” là gì?,mạnh mẽ,phát minh,bảo vệ,nhà soạn nhạc,A,powerful = mạnh mẽ
+C029,C,Từ vựng theo Unit,[Unit 5 Inventions] Nghĩa của từ “convenient” là gì?,khí hậu,tiện lợi,rừng nhiệt đới,mạnh mẽ,B,convenient = tiện lợi
+C030,C,Từ vựng theo Unit,[Unit 5 Inventions] Nghĩa của từ “experiment” là gì?,tuyệt chủng,động vật hoang dã,thí nghiệm,cơ hội,C,experiment = thí nghiệm
+C031,C,Từ vựng theo Unit,[Unit 6 Gender equality] Nghĩa của từ “equal” là gì?,việc nhà,năng lượng,tái chế,bình đẳng,D,equal = bình đẳng
+C032,C,Từ vựng theo Unit,[Unit 6 Gender equality] Nghĩa của từ “gender” là gì?,giới tính,quyên góp,khí hậu,kỹ thuật số,A,gender = giới tính
+C033,C,Từ vựng theo Unit,[Unit 6 Gender equality] Nghĩa của từ “opportunity” là gì?,sự hợp tác,cơ hội,giảm,ô nhiễm,B,opportunity = cơ hội
+C034,C,Từ vựng theo Unit,[Unit 6 Gender equality] Nghĩa của từ “discrimination” là gì?,từ thiện,địa phương,sự phân biệt đối xử,nhạc cụ,C,discrimination = sự phân biệt đối xử
+C035,C,Từ vựng theo Unit,[Unit 6 Gender equality] Nghĩa của từ “role” là gì?,từ thiện,thí nghiệm,cộng đồng,vai trò,D,role = vai trò
+C036,C,Từ vựng theo Unit,[Unit 6 Gender equality] Nghĩa của từ “right” là gì?,quyền,bảo vệ,sự hợp tác,thói quen hằng ngày,A,right = quyền
+C037,C,Từ vựng theo Unit,[Unit 7 International organisations] Nghĩa của từ “organisation” là gì?,thiết bị,tổ chức,cơ hội,giai điệu,B,organisation = tổ chức
+C038,C,Từ vựng theo Unit,[Unit 7 International organisations] Nghĩa của từ “member” là gì?,thiên nhiên,nhạc cụ,thành viên,rác thải,C,member = thành viên
+C039,C,Từ vựng theo Unit,[Unit 7 International organisations] Nghĩa của từ “peace” là gì?,khám phá,thế hệ,trực tuyến,hòa bình,D,peace = hòa bình
+C040,C,Từ vựng theo Unit,[Unit 7 International organisations] Nghĩa của từ “cooperation” là gì?,sự hợp tác,trụ cột kinh tế,bình đẳng,quyền,A,cooperation = sự hợp tác
+C041,C,Từ vựng theo Unit,[Unit 7 International organisations] Nghĩa của từ “support” là gì?,thiên nhiên,hỗ trợ,vai trò,từ thiện,B,support = hỗ trợ
+C042,C,Từ vựng theo Unit,[Unit 7 International organisations] Nghĩa của từ “global” là gì?,bền vững,môi trường sống,toàn cầu,mạnh mẽ,C,global = toàn cầu
+C043,C,Từ vựng theo Unit,[Unit 8 New ways to learn] Nghĩa của từ “online” là gì?,thế hệ,nhà soạn nhạc,sự hợp tác,trực tuyến,D,online = trực tuyến
+C044,C,Từ vựng theo Unit,[Unit 8 New ways to learn] Nghĩa của từ “platform” là gì?,nền tảng,thói quen hằng ngày,lời bài hát,môi trường sống,A,platform = nền tảng
+C045,C,Từ vựng theo Unit,[Unit 8 New ways to learn] Nghĩa của từ “flexible” là gì?,kỹ năng,linh hoạt,khám phá,giới tính,B,flexible = linh hoạt
+C046,C,Từ vựng theo Unit,[Unit 8 New ways to learn] Nghĩa của từ “digital” là gì?,động vật hoang dã,buổi hòa nhạc,kỹ thuật số,tiện lợi,C,digital = kỹ thuật số
+C047,C,Từ vựng theo Unit,[Unit 8 New ways to learn] Nghĩa của từ “skill” là gì?,tuyệt chủng,khám phá,thí nghiệm,kỹ năng,D,skill = kỹ năng
+C048,C,Từ vựng theo Unit,[Unit 8 New ways to learn] Nghĩa của từ “distance” là gì?,khoảng cách,sự hợp tác,hướng dẫn viên,nền tảng,A,distance = khoảng cách
+C049,C,Từ vựng theo Unit,[Unit 9 Protecting the environment] Nghĩa của từ “recycle” là gì?,vai trò,tái chế,nhạc cụ,khoảng cách,B,recycle = tái chế
+C050,C,Từ vựng theo Unit,[Unit 9 Protecting the environment] Nghĩa của từ “waste” là gì?,giảm,trực tuyến,rác thải,điểm đến,C,waste = rác thải
+C051,C,Từ vựng theo Unit,[Unit 9 Protecting the environment] Nghĩa của từ “reduce” là gì?,tái chế,loài,rác thải,giảm,D,reduce = giảm
+C052,C,Từ vựng theo Unit,[Unit 9 Protecting the environment] Nghĩa của từ “protect” là gì?,bảo vệ,du khách,tình nguyện viên,khán giả,A,protect = bảo vệ
+C053,C,Từ vựng theo Unit,[Unit 9 Protecting the environment] Nghĩa của từ “energy” là gì?,cộng đồng,năng lượng,tổ chức,khán giả,B,energy = năng lượng
+C054,C,Từ vựng theo Unit,[Unit 9 Protecting the environment] Nghĩa của từ “climate” là gì?,khoảng cách,giai điệu,khí hậu,nhà soạn nhạc,C,climate = khí hậu
+C055,C,Từ vựng theo Unit,[Unit 10 Ecotourism] Nghĩa của từ “tourist” là gì?,tiện lợi,nhạc cụ,động vật hoang dã,du khách,D,tourist = du khách
+C056,C,Từ vựng theo Unit,[Unit 10 Ecotourism] Nghĩa của từ “destination” là gì?,điểm đến,nhạc cụ,ô nhiễm,tình nguyện viên,A,destination = điểm đến
+C057,C,Từ vựng theo Unit,[Unit 10 Ecotourism] Nghĩa của từ “local” là gì?,thành viên,địa phương,bền vững,rừng nhiệt đới,B,local = địa phương
+C058,C,Từ vựng theo Unit,[Unit 10 Ecotourism] Nghĩa của từ “sustainable” là gì?,từ thiện,thế hệ,bền vững,giai điệu,C,sustainable = bền vững
+C059,C,Từ vựng theo Unit,[Unit 10 Ecotourism] Nghĩa của từ “guide” là gì?,thiết bị,nhà soạn nhạc,nhạc cụ,hướng dẫn viên,D,guide = hướng dẫn viên
+C060,C,Từ vựng theo Unit,[Unit 10 Ecotourism] Nghĩa của từ “rainforest” là gì?,rừng nhiệt đới,cơ hội,sự phân biệt đối xử,buổi hòa nhạc,A,rainforest = rừng nhiệt đới
+C061,C,Hiện tại hoàn thành,Nam has never ___ football.,plays,played,play,playing,B,has/have + V3 (quá khứ phân từ).
+C062,C,Hiện tại hoàn thành,Lan has never ___ TV.,watching,watches,watched,watch,C,has/have + V3 (quá khứ phân từ).
+C063,C,Hiện tại hoàn thành,Mai has never ___ lunch.,eat,ate,eating,eaten,D,has/have + V3 (quá khứ phân từ).
+C064,C,Hiện tại hoàn thành,Minh has never ___ milk.,drunk,drink,drank,drinking,A,has/have + V3 (quá khứ phân từ).
+C065,C,Hiện tại hoàn thành,Hoa has never ___ a letter.,writing,written,write,wrote,B,has/have + V3 (quá khứ phân từ).
+C066,C,Hiện tại hoàn thành,Tom has never ___ homework.,did,doing,done,do,C,has/have + V3 (quá khứ phân từ).
+C067,C,Hiện tại hoàn thành,Linda has never ___ a cake.,make,making,makes,made,D,has/have + V3 (quá khứ phân từ).
+C068,C,Hiện tại hoàn thành,Bao has never ___ a hat.,bought,buy,buying,buys,A,has/have + V3 (quá khứ phân từ).
+C069,C,Hiện tại hoàn thành,Trang has never ___ grandma.,visits,visited,visit,visiting,B,has/have + V3 (quá khứ phân từ).
+C070,C,Hiện tại hoàn thành,Huy has never ___ the room.,cleaning,cleans,cleaned,clean,C,has/have + V3 (quá khứ phân từ).
+C071,C,Hiện tại hoàn thành,Nam has never ___ dinner.,cook,cooking,cooks,cooked,D,has/have + V3 (quá khứ phân từ).
+C072,C,Hiện tại hoàn thành,Lan has never ___ English.,studied,study,studying,studies,A,has/have + V3 (quá khứ phân từ).
+C073,C,Hiện tại hoàn thành,Mai has never ___ to music.,listens,listened,listen,listening,B,has/have + V3 (quá khứ phân từ).
+C074,C,Hiện tại hoàn thành,Minh has never ___ the door.,opening,opens,opened,open,C,has/have + V3 (quá khứ phân từ).
+C075,C,Hiện tại hoàn thành,Hoa has never ___ the dishes.,wash,washing,washes,washed,D,has/have + V3 (quá khứ phân từ).
+C076,C,Hiện tại hoàn thành,Tom has never ___ a bike.,ridden,ride,rode,riding,A,has/have + V3 (quá khứ phân từ).
+C077,C,Hiện tại hoàn thành,Linda has never ___ a song.,singing,sung,sing,sang,B,has/have + V3 (quá khứ phân từ).
+C078,C,Hiện tại hoàn thành,Bao has never ___ a picture.,drew,drawing,drawn,draw,C,has/have + V3 (quá khứ phân từ).
+C079,C,Hiện tại hoàn thành,Trang has never ___ her mother.,help,helping,helps,helped,D,has/have + V3 (quá khứ phân từ).
+C080,C,Hiện tại hoàn thành,Huy has never ___ a gift.,brought,bring,bringing,brings,A,has/have + V3 (quá khứ phân từ).
+C081,C,So sánh,The red bag is ___ than the blue bag.,more tall,taller,tall,the tallest,B,So sánh hơn: adj-er / more adj + than.
+C082,C,So sánh,The red bag is ___ of all.,taller,the most tall,the tallest,tall,C,So sánh nhất: the + adj-est / the most + adj.
+C083,C,So sánh,The red bag is ___ than the blue bag.,short,the shortest,more short,shorter,D,So sánh hơn: adj-er / more adj + than.
+C084,C,So sánh,The red bag is ___ of all.,the shortest,short,shorter,the most short,A,So sánh nhất: the + adj-est / the most + adj.
+C085,C,So sánh,The red bag is ___ than the blue bag.,more big,bigger,big,the biggest,B,So sánh hơn: adj-er / more adj + than.
+C086,C,So sánh,The red bag is ___ of all.,bigger,the most big,the biggest,big,C,So sánh nhất: the + adj-est / the most + adj.
+C087,C,So sánh,The red bag is ___ than the blue bag.,hot,the hottest,more hot,hotter,D,So sánh hơn: adj-er / more adj + than.
+C088,C,So sánh,The red bag is ___ of all.,the hottest,hot,hotter,the most hot,A,So sánh nhất: the + adj-est / the most + adj.
+C089,C,So sánh,The red bag is ___ than the blue bag.,more cheap,cheaper,cheap,the cheapest,B,So sánh hơn: adj-er / more adj + than.
+C090,C,So sánh,The red bag is ___ of all.,cheaper,the most cheap,the cheapest,cheap,C,So sánh nhất: the + adj-est / the most + adj.
+C091,C,So sánh,The red bag is ___ than the blue bag.,old,the oldest,more old,older,D,So sánh hơn: adj-er / more adj + than.
+C092,C,So sánh,The red bag is ___ of all.,the oldest,old,older,the most old,A,So sánh nhất: the + adj-est / the most + adj.
+C093,C,So sánh,The red bag is ___ than the blue bag.,more fast,faster,fast,the fastest,B,So sánh hơn: adj-er / more adj + than.
+C094,C,So sánh,The red bag is ___ of all.,faster,the most fast,the fastest,fast,C,So sánh nhất: the + adj-est / the most + adj.
+C095,C,So sánh,The red bag is ___ than the blue bag.,large,the largest,more large,larger,D,So sánh hơn: adj-er / more adj + than.
+C096,C,So sánh,The red bag is ___ of all.,the largest,large,larger,the most large,A,So sánh nhất: the + adj-est / the most + adj.
+C097,C,So sánh,The red bag is ___ than the blue bag.,more easy,easier,easy,the easiest,B,So sánh hơn: adj-er / more adj + than.
+C098,C,So sánh,The red bag is ___ of all.,easier,the most easy,the easiest,easy,C,So sánh nhất: the + adj-est / the most + adj.
+C099,C,So sánh,The red bag is ___ than the blue bag.,happy,the happiest,more happy,happier,D,So sánh hơn: adj-er / more adj + than.
+C100,C,So sánh,The red bag is ___ of all.,the happiest,happy,happier,the most happy,A,So sánh nhất: the + adj-est / the most + adj.
+C101,C,So sánh,The red bag is ___ than the blue bag.,more heavy,heavier,heavy,the heaviest,B,So sánh hơn: adj-er / more adj + than.
+C102,C,So sánh,The red bag is ___ of all.,heavier,the most heavy,the heaviest,heavy,C,So sánh nhất: the + adj-est / the most + adj.
+C103,C,So sánh,The red bag is ___ than the blue bag.,good,the best,gooder,better,D,So sánh hơn: adj-er / more adj + than.
+C104,C,So sánh,The red bag is ___ of all.,the best,good,better,the goodest,A,So sánh nhất: the + adj-est / the most + adj.
+C105,C,So sánh,The red bag is ___ than the blue bag.,bader,worse,bad,the worst,B,So sánh hơn: adj-er / more adj + than.
+C106,C,So sánh,The red bag is ___ of all.,worse,the badest,the worst,bad,C,So sánh nhất: the + adj-est / the most + adj.
+C107,C,So sánh,The red bag is ___ than the blue bag.,beautiful,the most beautiful,beautifuler,more beautiful,D,So sánh hơn: adj-er / more adj + than.
+C108,C,So sánh,The red bag is ___ of all.,the most beautiful,beautiful,more beautiful,the beautifulest,A,So sánh nhất: the + adj-est / the most + adj.
+C109,C,So sánh,The red bag is ___ than the blue bag.,expensiveer,more expensive,expensive,the most expensive,B,So sánh hơn: adj-er / more adj + than.
+C110,C,So sánh,The red bag is ___ of all.,more expensive,the expensiveest,the most expensive,expensive,C,So sánh nhất: the + adj-est / the most + adj.
+C111,C,So sánh,The red bag is ___ than the blue bag.,interesting,the most interesting,interestinger,more interesting,D,So sánh hơn: adj-er / more adj + than.
+C112,C,So sánh,The red bag is ___ of all.,the most interesting,interesting,more interesting,the interestingest,A,So sánh nhất: the + adj-est / the most + adj.
+C113,C,So sánh,The red bag is ___ than the blue bag.,difficulter,more difficult,difficult,the most difficult,B,So sánh hơn: adj-er / more adj + than.
+C114,C,So sánh,The red bag is ___ of all.,more difficult,the difficultest,the most difficult,difficult,C,So sánh nhất: the + adj-est / the most + adj.
+C115,C,So sánh,The red bag is ___ than the blue bag.,important,the most important,importanter,more important,D,So sánh hơn: adj-er / more adj + than.
+C116,C,So sánh,The red bag is ___ of all.,the most important,important,more important,the importantest,A,So sánh nhất: the + adj-est / the most + adj.
+C117,C,So sánh,The red bag is ___ than the blue bag.,popularer,more popular,popular,the most popular,B,So sánh hơn: adj-er / more adj + than.
+C118,C,So sánh,The red bag is ___ of all.,more popular,the popularest,the most popular,popular,C,So sánh nhất: the + adj-est / the most + adj.
+C119,C,So sánh,The red bag is ___ than the blue bag.,dangerous,the most dangerous,dangerouser,more dangerous,D,So sánh hơn: adj-er / more adj + than.
+C120,C,So sánh,The red bag is ___ of all.,the most dangerous,dangerous,more dangerous,the dangerousest,A,So sánh nhất: the + adj-est / the most + adj.
+C121,C,V-ing / to V,Nam enjoyed ___ football.,played,playing,to play,play,B,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C122,C,V-ing / to V,Lan finished ___ English.,learn,learned,learning,to learn,C,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C123,C,V-ing / to V,Mai avoided ___ pictures.,to draw,draw,drawed,drawing,D,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C124,C,V-ing / to V,Minh practised ___ museums.,visiting,to visit,visit,visited,A,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C125,C,V-ing / to V,Hoa suggested ___ comic books.,readed,reading,to read,read,B,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C126,C,V-ing / to V,Tom didn't mind ___ folk songs.,sing,singed,singing,to sing,C,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C127,C,V-ing / to V,Linda wanted ___ stories.,writing,write,to writing,to write,D,Sau want/decide/hope/plan/promise/learn dùng to V.
+C128,C,V-ing / to V,Bao decided ___ dinner.,to cook,cooking,cook,to cooking,A,Sau want/decide/hope/plan/promise/learn dùng to V.
+C129,C,V-ing / to V,Trang hoped ___ a bike.,to riding,to ride,riding,ride,B,Sau want/decide/hope/plan/promise/learn dùng to V.
+C130,C,V-ing / to V,Huy planned ___ the yard.,clean,to cleaning,to clean,cleaning,C,Sau want/decide/hope/plan/promise/learn dùng to V.
+C131,C,V-ing / to V,Nam promised ___ football.,playing,play,to playing,to play,D,Sau want/decide/hope/plan/promise/learn dùng to V.
+C132,C,V-ing / to V,Lan learned ___ English.,to learn,learning,learn,to learning,A,Sau want/decide/hope/plan/promise/learn dùng to V.
+C133,C,V-ing / to V,Mai enjoyed ___ the yard.,cleaned,cleaning,to clean,clean,B,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C134,C,V-ing / to V,Minh finished ___ football.,play,played,playing,to play,C,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C135,C,V-ing / to V,Hoa avoided ___ English.,to learn,learn,learned,learning,D,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C136,C,V-ing / to V,Tom practised ___ pictures.,drawing,to draw,draw,drawed,A,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C137,C,V-ing / to V,Linda suggested ___ museums.,visited,visiting,to visit,visit,B,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C138,C,V-ing / to V,Bao didn't mind ___ comic books.,read,readed,reading,to read,C,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C139,C,V-ing / to V,Trang wanted ___ folk songs.,singing,sing,to singing,to sing,D,Sau want/decide/hope/plan/promise/learn dùng to V.
+C140,C,V-ing / to V,Huy decided ___ stories.,to write,writing,write,to writing,A,Sau want/decide/hope/plan/promise/learn dùng to V.
+C141,C,V-ing / to V,Nam hoped ___ dinner.,to cooking,to cook,cooking,cook,B,Sau want/decide/hope/plan/promise/learn dùng to V.
+C142,C,V-ing / to V,Lan planned ___ a bike.,ride,to riding,to ride,riding,C,Sau want/decide/hope/plan/promise/learn dùng to V.
+C143,C,V-ing / to V,Mai promised ___ the yard.,cleaning,clean,to cleaning,to clean,D,Sau want/decide/hope/plan/promise/learn dùng to V.
+C144,C,V-ing / to V,Minh learned ___ football.,to play,playing,play,to playing,A,Sau want/decide/hope/plan/promise/learn dùng to V.
+C145,C,V-ing / to V,Hoa enjoyed ___ a bike.,rided,riding,to ride,ride,B,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C146,C,V-ing / to V,Tom finished ___ the yard.,clean,cleaned,cleaning,to clean,C,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C147,C,V-ing / to V,Linda avoided ___ football.,to play,play,played,playing,D,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C148,C,V-ing / to V,Bao practised ___ English.,learning,to learn,learn,learned,A,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C149,C,V-ing / to V,Trang suggested ___ pictures.,drawed,drawing,to draw,draw,B,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C150,C,V-ing / to V,Huy didn't mind ___ museums.,visit,visited,visiting,to visit,C,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C151,C,V-ing / to V,Nam wanted ___ comic books.,reading,read,to reading,to read,D,Sau want/decide/hope/plan/promise/learn dùng to V.
+C152,C,V-ing / to V,Lan decided ___ folk songs.,to sing,singing,sing,to singing,A,Sau want/decide/hope/plan/promise/learn dùng to V.
+C153,C,V-ing / to V,Mai hoped ___ stories.,to writing,to write,writing,write,B,Sau want/decide/hope/plan/promise/learn dùng to V.
+C154,C,V-ing / to V,Minh planned ___ dinner.,cook,to cooking,to cook,cooking,C,Sau want/decide/hope/plan/promise/learn dùng to V.
+C155,C,V-ing / to V,Hoa promised ___ a bike.,riding,ride,to riding,to ride,D,Sau want/decide/hope/plan/promise/learn dùng to V.
+C156,C,V-ing / to V,Tom learned ___ the yard.,to clean,cleaning,clean,to cleaning,A,Sau want/decide/hope/plan/promise/learn dùng to V.
+C157,C,V-ing / to V,Linda enjoyed ___ dinner.,cooked,cooking,to cook,cook,B,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C158,C,V-ing / to V,Bao finished ___ a bike.,ride,rided,riding,to ride,C,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C159,C,V-ing / to V,Trang avoided ___ the yard.,to clean,clean,cleaned,cleaning,D,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C160,C,V-ing / to V,Huy practised ___ football.,playing,to play,play,played,A,Sau enjoy/finish/avoid/practise/suggest/mind dùng V-ing.
+C161,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Minh plays football.],Minh will play football.,Minh plays football.,Minh played football.,Minh is playing football.,B,Nghe kỹ dạng của động từ.
+C162,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Hoa watched TV.],Hoa is watching TV.,Hoa will watch TV.,Hoa watched TV.,Hoa watches TV.,C,Nghe kỹ dạng của động từ.
+C163,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Tom is eating lunch.],Tom eats lunch.,Tom ate lunch.,Tom will eat lunch.,Tom is eating lunch.,D,Nghe kỹ dạng của động từ.
+C164,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Linda will drink milk.],Linda will drink milk.,Linda drinks milk.,Linda drank milk.,Linda is drinking milk.,A,Nghe kỹ dạng của động từ.
+C165,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Bao writes a letter.],Bao will write a letter.,Bao writes a letter.,Bao wrote a letter.,Bao is writing a letter.,B,Nghe kỹ dạng của động từ.
+C166,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Trang did homework.],Trang is doing homework.,Trang will do homework.,Trang did homework.,Trang does homework.,C,Nghe kỹ dạng của động từ.
+C167,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Huy is making a cake.],Huy makes a cake.,Huy made a cake.,Huy will make a cake.,Huy is making a cake.,D,Nghe kỹ dạng của động từ.
+C168,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Nam will buy a hat.],Nam will buy a hat.,Nam buys a hat.,Nam bought a hat.,Nam is buying a hat.,A,Nghe kỹ dạng của động từ.
+C169,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Lan visits grandma.],Lan will visit grandma.,Lan visits grandma.,Lan visited grandma.,Lan is visiting grandma.,B,Nghe kỹ dạng của động từ.
+C170,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Mai cleaned the room.],Mai is cleaning the room.,Mai will clean the room.,Mai cleaned the room.,Mai cleans the room.,C,Nghe kỹ dạng của động từ.
+C171,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Minh is cooking dinner.],Minh cooks dinner.,Minh cooked dinner.,Minh will cook dinner.,Minh is cooking dinner.,D,Nghe kỹ dạng của động từ.
+C172,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Hoa will study English.],Hoa will study English.,Hoa studies English.,Hoa studied English.,Hoa is studying English.,A,Nghe kỹ dạng của động từ.
+C173,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Tom listens to music.],Tom will listen to music.,Tom listens to music.,Tom listened to music.,Tom is listening to music.,B,Nghe kỹ dạng của động từ.
+C174,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Linda opened the door.],Linda is opening the door.,Linda will open the door.,Linda opened the door.,Linda opens the door.,C,Nghe kỹ dạng của động từ.
+C175,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Bao is washing the dishes.],Bao washes the dishes.,Bao washed the dishes.,Bao will wash the dishes.,Bao is washing the dishes.,D,Nghe kỹ dạng của động từ.
+C176,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Trang will ride a bike.],Trang will ride a bike.,Trang rides a bike.,Trang rode a bike.,Trang is riding a bike.,A,Nghe kỹ dạng của động từ.
+C177,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Huy sings a song.],Huy will sing a song.,Huy sings a song.,Huy sang a song.,Huy is singing a song.,B,Nghe kỹ dạng của động từ.
+C178,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Nam drew a picture.],Nam is drawing a picture.,Nam will draw a picture.,Nam drew a picture.,Nam draws a picture.,C,Nghe kỹ dạng của động từ.
+C179,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Lan is helping her mother.],Lan helps her mother.,Lan helped her mother.,Lan will help her mother.,Lan is helping her mother.,D,Nghe kỹ dạng của động từ.
+C180,C,Nghe hiểu,Nghe và chọn câu em nghe được. [nghe: Mai will bring a gift.],Mai will bring a gift.,Mai brings a gift.,Mai brought a gift.,Mai is bringing a gift.,A,Nghe kỹ dạng của động từ.
+C181,C,Ngữ pháp nền,She is interested ___ music.,for,in,at,on,B,
+C182,C,Ngữ pháp nền,How ___ homework do you have today?,few,a few,much,many,C,
+C183,C,Ngữ pháp nền,There aren't ___ chairs in the room.,much,a little,little,many,D,
+C184,C,Ngữ pháp nền,You ___ wear a helmet when riding a motorbike.,must,might,ought,would,A,
+C185,C,Ngữ pháp nền,You ___ talk loudly in the library.,might,mustn't,must,can,B,
+C186,C,Ngữ pháp nền,He is ___ honest boy.,the,some,an,a,C,
+C187,C,Ngữ pháp nền,I live ___ Hanoi.,on,at,to,in,D,
+C188,C,Ngữ pháp nền,We go to school ___ Monday to Friday.,from,since,at,in,A,
+C189,C,Ngữ pháp nền,The film starts ___ 7 p.m.,by,at,on,in,B,
+C190,C,Ngữ pháp nền,My birthday is ___ June.,at,from,in,on,C,
+C191,C,Ngữ pháp nền,She is good ___ English.,in,on,with,at,D,
+C192,C,Ngữ pháp nền,Can you help me ___ my homework?,with,for,at,to,A,
+C193,C,Ngữ pháp nền,___ you like some tea?,Can,Would,Are,Did,B,
+C194,C,Ngữ pháp nền,Mai is tired ___ she studied late last night.,but,although,because,so,C,
+C195,C,Ngữ pháp nền,"It rained heavily, ___ we stayed at home.",because,but,although,so,D,
+C196,C,Ngữ pháp nền,There ___ some milk in the fridge.,is,are,were,have,A,
+C197,C,Ngữ pháp nền,These ___ my new shoes.,be,are,is,am,B,
+C198,C,Ngữ pháp nền,I have lived here ___ 2019.,during,from,since,for,C,
+C199,C,Ngữ pháp nền,She has studied English ___ five years.,since,ago,in,for,D,
+C200,C,Ngữ pháp nền,Don't forget ___ the lights when you leave.,to turn off,turn off,turned off,turning off,A,
+D001,D,Thì cơ bản,Nam ___ football every day.,playing,plays,play,played,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D002,D,Thì cơ bản,Lan ___ football yesterday.,plays,playing,played,play,C,'yesterday' → quá khứ đơn.
+D003,D,Thì cơ bản,Look! Mai ___ football now.,plays,played,playing,is playing,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D004,D,Thì cơ bản,Minh ___ football tomorrow.,will play,played,playing,has played,A,'tomorrow' → tương lai đơn: will + V.
+D005,D,Thì cơ bản,Hoa ___ TV every day.,watching,watches,watch,watched,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D006,D,Thì cơ bản,Tom ___ TV yesterday.,watches,watching,watched,watch,C,'yesterday' → quá khứ đơn.
+D007,D,Thì cơ bản,Look! Linda ___ TV now.,watches,watched,watching,is watching,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D008,D,Thì cơ bản,Bao ___ TV tomorrow.,will watch,watched,watching,has watched,A,'tomorrow' → tương lai đơn: will + V.
+D009,D,Thì cơ bản,Trang ___ lunch every day.,eating,eats,eat,ate,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D010,D,Thì cơ bản,Huy ___ lunch yesterday.,eats,eating,ate,eat,C,'yesterday' → quá khứ đơn.
+D011,D,Thì cơ bản,Look! Nam ___ lunch now.,eats,ate,eating,is eating,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D012,D,Thì cơ bản,Lan ___ lunch tomorrow.,will eat,ate,eating,has eaten,A,'tomorrow' → tương lai đơn: will + V.
+D013,D,Thì cơ bản,Mai ___ milk every day.,drinking,drinks,drink,drank,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D014,D,Thì cơ bản,Minh ___ milk yesterday.,drinks,drinking,drank,drink,C,'yesterday' → quá khứ đơn.
+D015,D,Thì cơ bản,Look! Hoa ___ milk now.,drinks,drank,drinking,is drinking,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D016,D,Thì cơ bản,Tom ___ milk tomorrow.,will drink,drank,drinking,has drunk,A,'tomorrow' → tương lai đơn: will + V.
+D017,D,Thì cơ bản,Linda ___ a letter every day.,writing,writes,write,wrote,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D018,D,Thì cơ bản,Bao ___ a letter yesterday.,writes,writing,wrote,write,C,'yesterday' → quá khứ đơn.
+D019,D,Thì cơ bản,Look! Trang ___ a letter now.,writes,wrote,writing,is writing,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D020,D,Thì cơ bản,Huy ___ a letter tomorrow.,will write,wrote,writing,has written,A,'tomorrow' → tương lai đơn: will + V.
+D021,D,Thì cơ bản,Nam ___ homework every day.,doing,does,do,did,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D022,D,Thì cơ bản,Lan ___ homework yesterday.,does,doing,did,do,C,'yesterday' → quá khứ đơn.
+D023,D,Thì cơ bản,Look! Mai ___ homework now.,does,did,doing,is doing,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D024,D,Thì cơ bản,Minh ___ homework tomorrow.,will do,did,doing,has done,A,'tomorrow' → tương lai đơn: will + V.
+D025,D,Thì cơ bản,Hoa ___ a cake every day.,making,makes,make,made,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D026,D,Thì cơ bản,Tom ___ a cake yesterday.,makes,making,made,make,C,'yesterday' → quá khứ đơn.
+D027,D,Thì cơ bản,Look! Linda ___ a cake now.,makes,made,making,is making,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D028,D,Thì cơ bản,Bao ___ a cake tomorrow.,will make,made,making,has made,A,'tomorrow' → tương lai đơn: will + V.
+D029,D,Thì cơ bản,Trang ___ a hat every day.,buying,buys,buy,bought,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D030,D,Thì cơ bản,Huy ___ a hat yesterday.,buys,buying,bought,buy,C,'yesterday' → quá khứ đơn.
+D031,D,Thì cơ bản,Look! Nam ___ a hat now.,buys,bought,buying,is buying,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D032,D,Thì cơ bản,Lan ___ a hat tomorrow.,will buy,bought,buying,has bought,A,'tomorrow' → tương lai đơn: will + V.
+D033,D,Thì cơ bản,Mai ___ grandma every day.,visiting,visits,visit,visited,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D034,D,Thì cơ bản,Minh ___ grandma yesterday.,visits,visiting,visited,visit,C,'yesterday' → quá khứ đơn.
+D035,D,Thì cơ bản,Look! Hoa ___ grandma now.,visits,visited,visiting,is visiting,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D036,D,Thì cơ bản,Tom ___ grandma tomorrow.,will visit,visited,visiting,has visited,A,'tomorrow' → tương lai đơn: will + V.
+D037,D,Thì cơ bản,Linda ___ the room every day.,cleaning,cleans,clean,cleaned,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D038,D,Thì cơ bản,Bao ___ the room yesterday.,cleans,cleaning,cleaned,clean,C,'yesterday' → quá khứ đơn.
+D039,D,Thì cơ bản,Look! Trang ___ the room now.,cleans,cleaned,cleaning,is cleaning,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D040,D,Thì cơ bản,Huy ___ the room tomorrow.,will clean,cleaned,cleaning,has cleaned,A,'tomorrow' → tương lai đơn: will + V.
+D041,D,Thì cơ bản,Nam ___ dinner every day.,cooking,cooks,cook,cooked,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D042,D,Thì cơ bản,Lan ___ dinner yesterday.,cooks,cooking,cooked,cook,C,'yesterday' → quá khứ đơn.
+D043,D,Thì cơ bản,Look! Mai ___ dinner now.,cooks,cooked,cooking,is cooking,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D044,D,Thì cơ bản,Minh ___ dinner tomorrow.,will cook,cooked,cooking,has cooked,A,'tomorrow' → tương lai đơn: will + V.
+D045,D,Thì cơ bản,Hoa ___ English every day.,studying,studies,study,studied,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D046,D,Thì cơ bản,Tom ___ English yesterday.,studies,studying,studied,study,C,'yesterday' → quá khứ đơn.
+D047,D,Thì cơ bản,Look! Linda ___ English now.,studies,studied,studying,is studying,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D048,D,Thì cơ bản,Bao ___ English tomorrow.,will study,studied,studying,has studied,A,'tomorrow' → tương lai đơn: will + V.
+D049,D,Thì cơ bản,Trang ___ to music every day.,listening,listens,listen,listened,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D050,D,Thì cơ bản,Huy ___ to music yesterday.,listens,listening,listened,listen,C,'yesterday' → quá khứ đơn.
+D051,D,Thì cơ bản,Look! Nam ___ to music now.,listens,listened,listening,is listening,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D052,D,Thì cơ bản,Lan ___ to music tomorrow.,will listen,listened,listening,has listened,A,'tomorrow' → tương lai đơn: will + V.
+D053,D,Thì cơ bản,Mai ___ the door every day.,opening,opens,open,opened,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D054,D,Thì cơ bản,Minh ___ the door yesterday.,opens,opening,opened,open,C,'yesterday' → quá khứ đơn.
+D055,D,Thì cơ bản,Look! Hoa ___ the door now.,opens,opened,opening,is opening,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D056,D,Thì cơ bản,Tom ___ the door tomorrow.,will open,opened,opening,has opened,A,'tomorrow' → tương lai đơn: will + V.
+D057,D,Thì cơ bản,Linda ___ the dishes every day.,washing,washes,wash,washed,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D058,D,Thì cơ bản,Bao ___ the dishes yesterday.,washes,washing,washed,wash,C,'yesterday' → quá khứ đơn.
+D059,D,Thì cơ bản,Look! Trang ___ the dishes now.,washes,washed,washing,is washing,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D060,D,Thì cơ bản,Huy ___ the dishes tomorrow.,will wash,washed,washing,has washed,A,'tomorrow' → tương lai đơn: will + V.
+D061,D,Thì cơ bản,Nam ___ a bike every day.,riding,rides,ride,rode,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D062,D,Thì cơ bản,Lan ___ a bike yesterday.,rides,riding,rode,ride,C,'yesterday' → quá khứ đơn.
+D063,D,Thì cơ bản,Look! Mai ___ a bike now.,rides,rode,riding,is riding,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D064,D,Thì cơ bản,Minh ___ a bike tomorrow.,will ride,rode,riding,has ridden,A,'tomorrow' → tương lai đơn: will + V.
+D065,D,Thì cơ bản,Hoa ___ a song every day.,singing,sings,sing,sang,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D066,D,Thì cơ bản,Tom ___ a song yesterday.,sings,singing,sang,sing,C,'yesterday' → quá khứ đơn.
+D067,D,Thì cơ bản,Look! Linda ___ a song now.,sings,sang,singing,is singing,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D068,D,Thì cơ bản,Bao ___ a song tomorrow.,will sing,sang,singing,has sung,A,'tomorrow' → tương lai đơn: will + V.
+D069,D,Thì cơ bản,Trang ___ a picture every day.,drawing,draws,draw,drew,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D070,D,Thì cơ bản,Huy ___ a picture yesterday.,draws,drawing,drew,draw,C,'yesterday' → quá khứ đơn.
+D071,D,Thì cơ bản,Look! Nam ___ a picture now.,draws,drew,drawing,is drawing,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D072,D,Thì cơ bản,Lan ___ a picture tomorrow.,will draw,drew,drawing,has drawn,A,'tomorrow' → tương lai đơn: will + V.
+D073,D,Thì cơ bản,Mai ___ her mother every day.,helping,helps,help,helped,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D074,D,Thì cơ bản,Minh ___ her mother yesterday.,helps,helping,helped,help,C,'yesterday' → quá khứ đơn.
+D075,D,Thì cơ bản,Look! Hoa ___ her mother now.,helps,helped,helping,is helping,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D076,D,Thì cơ bản,Tom ___ her mother tomorrow.,will help,helped,helping,has helped,A,'tomorrow' → tương lai đơn: will + V.
+D077,D,Thì cơ bản,Linda ___ a gift every day.,bringing,brings,bring,brought,B,"'every day' → hiện tại đơn, ngôi 3 số ít thêm -s/-es."
+D078,D,Thì cơ bản,Bao ___ a gift yesterday.,brings,bringing,brought,bring,C,'yesterday' → quá khứ đơn.
+D079,D,Thì cơ bản,Look! Trang ___ a gift now.,brings,brought,bringing,is bringing,D,'Look!/now' → hiện tại tiếp diễn: is/are + V-ing.
+D080,D,Thì cơ bản,Huy ___ a gift tomorrow.,will bring,brought,bringing,has brought,A,'tomorrow' → tương lai đơn: will + V.
+D081,D,Từ vựng cơ bản,Nghĩa của từ “mother” là gì?,công viên,mẹ,rau,nhà bếp,B,mother = mẹ
+D082,D,Từ vựng cơ bản,Nghĩa của từ “father” là gì?,bài học,phòng tắm,bố,mẹ,C,father = bố
+D083,D,Từ vựng cơ bản,Nghĩa của từ “brother” là gì?,bài học,thịt gà,buổi sáng,anh/em trai,D,brother = anh/em trai
+D084,D,Từ vựng cơ bản,Nghĩa của từ “sister” là gì?,chị/em gái,cô/dì,chậm,anh/em trai,A,sister = chị/em gái
+D085,D,Từ vựng cơ bản,Nghĩa của từ “grandmother” là gì?,bài tập về nhà,bà,cái ghế,con thỏ,B,grandmother = bà
+D086,D,Từ vựng cơ bản,Nghĩa của từ “uncle” là gì?,cá,nhanh,chú/bác,cửa hàng,C,uncle = chú/bác
+D087,D,Từ vựng cơ bản,Nghĩa của từ “aunt” là gì?,vui,ngân hàng,cá,cô/dì,D,aunt = cô/dì
+D088,D,Từ vựng cơ bản,Nghĩa của từ “teacher” là gì?,giáo viên,cửa ra vào,thịt gà,chú/bác,A,teacher = giáo viên
+D089,D,Từ vựng cơ bản,Nghĩa của từ “student” là gì?,công viên,học sinh,sân bay,có nắng,B,student = học sinh
+D090,D,Từ vựng cơ bản,Nghĩa của từ “classroom” là gì?,cửa hàng,công viên,lớp học,cơm/gạo,C,classroom = lớp học
+D091,D,Từ vựng cơ bản,Nghĩa của từ “library” là gì?,anh/em trai,con thỏ,bài tập về nhà,thư viện,D,library = thư viện
+D092,D,Từ vựng cơ bản,Nghĩa của từ “homework” là gì?,bài tập về nhà,chị/em gái,chú/bác,cơm/gạo,A,homework = bài tập về nhà
+D093,D,Từ vựng cơ bản,Nghĩa của từ “lesson” là gì?,khó,bài học,cũ,vở,B,lesson = bài học
+D094,D,Từ vựng cơ bản,Nghĩa của từ “exam” là gì?,cô/dì,anh/em trai,kỳ thi,ngủ,C,exam = kỳ thi
+D095,D,Từ vựng cơ bản,Nghĩa của từ “notebook” là gì?,dòng sông,nhà bếp,chợ,vở,D,notebook = vở
+D096,D,Từ vựng cơ bản,Nghĩa của từ “pencil” là gì?,bút chì,phòng tắm,mẹ,đi bộ,A,pencil = bút chì
+D097,D,Từ vựng cơ bản,Nghĩa của từ “ruler” là gì?,dòng sông,thước kẻ,học sinh,công viên,B,ruler = thước kẻ
+D098,D,Từ vựng cơ bản,Nghĩa của từ “bread” là gì?,cửa hàng,học sinh,bánh mì,bài tập về nhà,C,bread = bánh mì
+D099,D,Từ vựng cơ bản,Nghĩa của từ “rice” là gì?,chờ đợi,phòng ngủ,lớp học,cơm/gạo,D,rice = cơm/gạo
+D100,D,Từ vựng cơ bản,Nghĩa của từ “chicken” là gì?,thịt gà,phòng tắm,con ngựa,con chó,A,chicken = thịt gà
+D101,D,Từ vựng cơ bản,Nghĩa của từ “fish” là gì?,ngân hàng,cá,con thỏ,đi bộ,B,fish = cá
+D102,D,Từ vựng cơ bản,Nghĩa của từ “egg” là gì?,lớp học,bệnh viện,trứng,khó,C,egg = trứng
+D103,D,Từ vựng cơ bản,Nghĩa của từ “apple” là gì?,cửa ra vào,chú/bác,rau,quả táo,D,apple = quả táo
+D104,D,Từ vựng cơ bản,Nghĩa của từ “banana” là gì?,quả chuối,lớp học,cơm/gạo,buồn,A,banana = quả chuối
+D105,D,Từ vựng cơ bản,Nghĩa của từ “milk” là gì?,bánh mì,sữa,phòng ngủ,cái ghế,B,milk = sữa
+D106,D,Từ vựng cơ bản,Nghĩa của từ “water” là gì?,bệnh viện,giáo viên,nước,bố,C,water = nước
+D107,D,Từ vựng cơ bản,Nghĩa của từ “vegetable” là gì?,chợ,khu vườn,bài học,rau,D,vegetable = rau
+D108,D,Từ vựng cơ bản,Nghĩa của từ “dog” là gì?,con chó,con mèo,chợ,cái bàn,A,dog = con chó
+D109,D,Từ vựng cơ bản,Nghĩa của từ “cat” là gì?,cười,con mèo,nông dân,cửa ra vào,B,cat = con mèo
+D110,D,Từ vựng cơ bản,Nghĩa của từ “bird” là gì?,bút chì,nước,con chim,cười,C,bird = con chim
+D111,D,Từ vựng cơ bản,Nghĩa của từ “rabbit” là gì?,to,thư viện,chờ đợi,con thỏ,D,rabbit = con thỏ
+D112,D,Từ vựng cơ bản,Nghĩa của từ “horse” là gì?,con ngựa,anh/em trai,cái bàn,đi bộ,A,horse = con ngựa
+D113,D,Từ vựng cơ bản,Nghĩa của từ “kitchen” là gì?,ngủ,nhà bếp,lớp học,công viên,B,kitchen = nhà bếp
+D114,D,Từ vựng cơ bản,Nghĩa của từ “bedroom” là gì?,nhanh,rau,phòng ngủ,khu vườn,C,bedroom = phòng ngủ
+D115,D,Từ vựng cơ bản,Nghĩa của từ “bathroom” là gì?,rau,lớp học,bài tập về nhà,phòng tắm,D,bathroom = phòng tắm
+D116,D,Từ vựng cơ bản,Nghĩa của từ “garden” là gì?,khu vườn,cơm/gạo,cửa hàng,phòng ngủ,A,garden = khu vườn
+D117,D,Từ vựng cơ bản,Nghĩa của từ “window” là gì?,sân bay,cửa sổ,cũ,thước kẻ,B,window = cửa sổ
+D118,D,Từ vựng cơ bản,Nghĩa của từ “door” là gì?,vở,cũ,cửa ra vào,khu vườn,C,door = cửa ra vào
+D119,D,Từ vựng cơ bản,Nghĩa của từ “table” là gì?,con chim,ngân hàng,chợ,cái bàn,D,table = cái bàn
+D120,D,Từ vựng cơ bản,Nghĩa của từ “chair” là gì?,cái ghế,chậm,chị/em gái,cá,A,chair = cái ghế
+D121,D,Từ vựng cơ bản,Nghĩa của từ “big” là gì?,ngủ,to,mẹ,chợ,B,big = to
+D122,D,Từ vựng cơ bản,Nghĩa của từ “small” là gì?,cái bàn,cơm/gạo,nhỏ,buổi sáng,C,small = nhỏ
+D123,D,Từ vựng cơ bản,Nghĩa của từ “happy” là gì?,có mưa,lạnh,khó,vui,D,happy = vui
+D124,D,Từ vựng cơ bản,Nghĩa của từ “sad” là gì?,buồn,to,bút chì,vui,A,sad = buồn
+D125,D,Từ vựng cơ bản,Nghĩa của từ “hot” là gì?,buồn,nóng,mẹ,nhỏ,B,hot = nóng
+D126,D,Từ vựng cơ bản,Nghĩa của từ “cold” là gì?,bút chì,nước,lạnh,chậm,C,cold = lạnh
+D127,D,Từ vựng cơ bản,Nghĩa của từ “new” là gì?,bố,cửa ra vào,nhà bếp,mới,D,new = mới
+D128,D,Từ vựng cơ bản,Nghĩa của từ “old” là gì?,cũ,dễ,học sinh,chậm,A,old = cũ
+D129,D,Từ vựng cơ bản,Nghĩa của từ “easy” là gì?,mới,dễ,nhanh,lớp học,B,easy = dễ
+D130,D,Từ vựng cơ bản,Nghĩa của từ “difficult” là gì?,khu vườn,cô/dì,khó,có nắng,C,difficult = khó
+D131,D,Từ vựng cơ bản,Nghĩa của từ “fast” là gì?,khu vườn,kỳ thi,cô/dì,nhanh,D,fast = nhanh
+D132,D,Từ vựng cơ bản,Nghĩa của từ “slow” là gì?,chậm,cửa sổ,thịt gà,con ngựa,A,slow = chậm
+D133,D,Từ vựng cơ bản,Nghĩa của từ “morning” là gì?,sân bay,buổi sáng,phòng tắm,chạy,B,morning = buổi sáng
+D134,D,Từ vựng cơ bản,Nghĩa của từ “evening” là gì?,sữa,cũ,buổi tối,to,C,evening = buổi tối
+D135,D,Từ vựng cơ bản,Nghĩa của từ “rainy” là gì?,có nắng,chị/em gái,chậm,có mưa,D,rainy = có mưa
+D136,D,Từ vựng cơ bản,Nghĩa của từ “sunny” là gì?,có nắng,rau,thư viện,cô/dì,A,sunny = có nắng
+D137,D,Từ vựng cơ bản,Nghĩa của từ “run” là gì?,bánh mì,chạy,buổi sáng,ngủ,B,run = chạy
+D138,D,Từ vựng cơ bản,Nghĩa của từ “swim” là gì?,chợ,cô/dì,bơi,cửa sổ,C,swim = bơi
+D139,D,Từ vựng cơ bản,Nghĩa của từ “sleep” là gì?,thước kẻ,trứng,chờ đợi,ngủ,D,sleep = ngủ
+D140,D,Từ vựng cơ bản,Nghĩa của từ “walk” là gì?,đi bộ,buổi tối,buồn,cửa sổ,A,walk = đi bộ
+D141,D,Từ vựng cơ bản,Nghĩa của từ “laugh” là gì?,phòng ngủ,cười,cái bàn,nhà bếp,B,laugh = cười
+D142,D,Từ vựng cơ bản,Nghĩa của từ “wait” là gì?,con thỏ,cái bàn,chờ đợi,chậm,C,wait = chờ đợi
+D143,D,Từ vựng cơ bản,Nghĩa của từ “hospital” là gì?,chờ đợi,nhanh,bút chì,bệnh viện,D,hospital = bệnh viện
+D144,D,Từ vựng cơ bản,Nghĩa của từ “market” là gì?,chợ,trứng,cá,lớp học,A,market = chợ
+D145,D,Từ vựng cơ bản,Nghĩa của từ “bank” là gì?,chợ,ngân hàng,rau,công viên,B,bank = ngân hàng
+D146,D,Từ vựng cơ bản,Nghĩa của từ “park” là gì?,bơi,vui,công viên,con mèo,C,park = công viên
+D147,D,Từ vựng cơ bản,Nghĩa của từ “airport” là gì?,bơi,có mưa,bánh mì,sân bay,D,airport = sân bay
+D148,D,Từ vựng cơ bản,Nghĩa của từ “farmer” là gì?,nông dân,sữa,con ngựa,bài tập về nhà,A,farmer = nông dân
+D149,D,Từ vựng cơ bản,Nghĩa của từ “shop” là gì?,bài tập về nhà,cửa hàng,quả táo,buồn,B,shop = cửa hàng
+D150,D,Từ vựng cơ bản,Nghĩa của từ “river” là gì?,con thỏ,cũ,dòng sông,to,C,river = dòng sông
+D151,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “mẹ”?,bathroom,vegetable,sister,mother,D,mẹ = mother
+D152,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “bố”?,father,evening,fast,shop,A,bố = father
+D153,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “anh/em trai”?,garden,brother,dog,difficult,B,anh/em trai = brother
+D154,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “chị/em gái”?,student,bank,sister,hot,C,chị/em gái = sister
+D155,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “bà”?,window,old,bread,grandmother,D,bà = grandmother
+D156,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “chú/bác”?,uncle,park,shop,cat,A,chú/bác = uncle
+D157,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “cô/dì”?,kitchen,aunt,lesson,garden,B,cô/dì = aunt
+D158,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “giáo viên”?,morning,sleep,teacher,fast,C,giáo viên = teacher
+D159,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “học sinh”?,run,big,brother,student,D,học sinh = student
+D160,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “lớp học”?,classroom,bread,grandmother,sunny,A,lớp học = classroom
+D161,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “thư viện”?,mother,library,wait,market,B,thư viện = library
+D162,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “bài tập về nhà”?,slow,shop,homework,classroom,C,bài tập về nhà = homework
+D163,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “bài học”?,laugh,sleep,kitchen,lesson,D,bài học = lesson
+D164,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “kỳ thi”?,exam,notebook,bird,fish,A,kỳ thi = exam
+D165,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “vở”?,exam,notebook,fish,farmer,B,vở = notebook
+D166,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “bút chì”?,library,uncle,pencil,walk,C,bút chì = pencil
+D167,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “thước kẻ”?,mother,bread,rabbit,ruler,D,thước kẻ = ruler
+D168,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “bánh mì”?,bread,grandmother,chair,ruler,A,bánh mì = bread
+D169,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “cơm/gạo”?,run,rice,bedroom,shop,B,cơm/gạo = rice
+D170,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “thịt gà”?,lesson,classroom,chicken,notebook,C,thịt gà = chicken
+D171,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “cá”?,chair,shop,water,fish,D,cá = fish
+D172,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “trứng”?,egg,fast,bathroom,bird,A,trứng = egg
+D173,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “quả táo”?,river,apple,mother,father,B,quả táo = apple
+D174,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “quả chuối”?,walk,window,banana,chair,C,quả chuối = banana
+D175,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “sữa”?,small,kitchen,wait,milk,D,sữa = milk
+D176,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “nước”?,water,shop,horse,kitchen,A,nước = water
+D177,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “rau”?,big,vegetable,sister,evening,B,rau = vegetable
+D178,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “con chó”?,brother,milk,dog,teacher,C,con chó = dog
+D179,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “con mèo”?,bank,rainy,library,cat,D,con mèo = cat
+D180,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “con chim”?,bird,bedroom,rabbit,sunny,A,con chim = bird
+D181,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “con thỏ”?,bank,rabbit,easy,bird,B,con thỏ = rabbit
+D182,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “con ngựa”?,hot,rainy,horse,grandmother,C,con ngựa = horse
+D183,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “nhà bếp”?,old,slow,water,kitchen,D,nhà bếp = kitchen
+D184,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “phòng ngủ”?,bedroom,mother,table,park,A,phòng ngủ = bedroom
+D185,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “phòng tắm”?,bank,bathroom,student,vegetable,B,phòng tắm = bathroom
+D186,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “khu vườn”?,big,milk,garden,water,C,khu vườn = garden
+D187,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “cửa sổ”?,bird,laugh,cat,window,D,cửa sổ = window
+D188,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “cửa ra vào”?,door,bedroom,table,exam,A,cửa ra vào = door
+D189,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “cái bàn”?,cat,table,bank,banana,B,cái bàn = table
+D190,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “cái ghế”?,rainy,teacher,chair,market,C,cái ghế = chair
+D191,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “to”?,rice,slow,aunt,big,D,to = big
+D192,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “nhỏ”?,small,dog,sister,rice,A,nhỏ = small
+D193,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “vui”?,teacher,happy,rainy,aunt,B,vui = happy
+D194,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “buồn”?,slow,sleep,sad,banana,C,buồn = sad
+D195,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “nóng”?,big,notebook,library,hot,D,nóng = hot
+D196,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “lạnh”?,cold,egg,happy,milk,A,lạnh = cold
+D197,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “mới”?,laugh,new,banana,shop,B,mới = new
+D198,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “cũ”?,chair,difficult,old,grandmother,C,cũ = old
+D199,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “dễ”?,old,happy,swim,easy,D,dễ = easy
+D200,D,Từ vựng cơ bản,Từ tiếng Anh nào có nghĩa là “khó”?,difficult,egg,exam,mother,A,khó = difficult

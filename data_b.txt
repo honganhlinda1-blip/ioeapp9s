@@ -1,0 +1,165 @@
+
+@Conditionals
+If it rains tomorrow, we ___ at home.|will stay|stay|would stay|stayed|Loại 1: If + hiện tại, will + V.
+If I ___ you, I would study harder.|were|am|will be|had been|Loại 2: giả định không có thật ở hiện tại.
+If she had studied, she ___ the exam.|would have passed|would pass|will pass|passed|Loại 3: if + had V3, would have V3.
+If you heat water to 100°C, it ___.|boils|would boil|had boiled|boiling|Loại 0: sự thật hiển nhiên.
+Unless you hurry, you ___ the bus.|will miss|won't miss|would have missed|missed|Unless = if not; loại 1.
+If I ___ more money, I would buy a new laptop.|had|have|will have|would have|Loại 2.
+If they ___ earlier, they would have caught the train.|had left|left|leave|would leave|Loại 3.
+What would you do if you ___ the lottery?|won|win|will win|had won|Loại 2.
+If he ___ harder, he will pass the exam.|studies|studied|will study|would study|Loại 1.
+If it ___ so cold, we would go swimming.|weren't|isn't|won't be|hadn't been|Loại 2.
+I would have called you if I ___ your number.|had had|had|have had|would have had|Loại 3: had + V3.
+If you ___ to the party, you would have met her.|had come|came|come|would come|Loại 3.
+Provided that you ___ carefully, you will understand the lesson.|listen|listened|would listen|had listened|Provided that = if; loại 1.
+If she ___ so tired, she would go out with us.|weren't|isn't|hasn't been|wouldn't be|Loại 2.
+We will go camping if the weather ___ fine.|is|will be|would be|were|Mệnh đề if loại 1 dùng hiện tại.
+If I ___ a bird, I would fly to you.|were|am|had been|will be|Loại 2 dùng were cho mọi ngôi.
+She would be healthier if she ___ more exercise.|did|does|will do|would do|Loại 2.
+If you don't take an umbrella, you ___ wet.|will get|would get|got|had got|Loại 1.
+If he hadn't been late, he ___ the beginning of the film.|would have seen|would see|will see|saw|Loại 3.
+___ you need help, call me.|Should|Would|Did|Were|Đảo ngữ loại 1: Should + S + V.
+As long as you ___ the rules, you can use the library.|follow|will follow|followed|would follow|As long as = if; loại 1.
+If I ___ her address, I would write to her.|knew|know|had known|will know|Loại 2.
+If we ___ the bus, we would have arrived on time.|hadn't missed|didn't miss|don't miss|wouldn't miss|Loại 3.
+She wouldn't be angry if you ___ on time every day.|came|come|will come|would come|Loại 2.
+If water reaches 0°C, it ___ into ice.|turns|would turn|turned|had turned|Loại 0.
+You will pass the test if you ___ hard.|work|worked|would work|had worked|Loại 1.
+If I had known the truth, I ___ you.|would have told|would tell|will tell|told|Loại 3.
+If I ___ rich, I would travel around the world.|were|am|will be|had been|Loại 2.
+If the teacher ___ ill, the class will be cancelled.|is|were|would be|had been|Loại 1.
+Had she studied harder, she ___ the exam.|would have passed|would pass|will pass|passed|Đảo ngữ loại 3: Had + S + V3.
+If they ___ the match, they would celebrate.|won|win|will win|had won|Loại 2.
+What will you do if you ___ the exam?|fail|failed|will fail|would fail|Loại 1.
+If you ___ in my position, what would you do?|were|are|had been|will be|Loại 2.
+If we recycle more, the planet ___ cleaner.|will be|would be|would have been|is being|Loại 1.
+She would have bought the dress if it ___ cheaper.|had been|was|were|is|Loại 3.
+If he ___ me, I would answer.|called|calls|will call|had called|Loại 2.
+Suppose you ___ a million dollars, what would you buy?|had|have|will have|had had|Suppose = if; loại 2.
+I wouldn't do that if I ___ you.|were|am|will be|had been|Loại 2.
+If it ___ tomorrow, the match will be postponed.|rains|rained|would rain|will rain|Loại 1.
+If you ___ the instructions carefully, you wouldn't have made mistakes.|had read|read|reads|would read|Loại 3.
+@Relative clauses
+The man ___ lives next door is a doctor.|who|which|whose|whom|who thay cho người, làm chủ ngữ.
+The book ___ I bought yesterday is interesting.|which|who|whose|where|which thay cho vật.
+That is the girl ___ father is a pilot.|whose|who|which|whom|whose chỉ sở hữu.
+This is the town ___ I was born.|where|which|who|when|where thay cho nơi chốn.
+I remember the day ___ we first met.|when|where|which|who|when thay cho thời gian.
+The woman to ___ I spoke was kind.|whom|who|which|whose|Sau giới từ dùng whom.
+The car ___ is parked outside is mine.|which|who|whose|where|which thay cho vật.
+He is the teacher ___ everyone admires.|whom|whose|where|when|whom làm tân ngữ chỉ người.
+The students ___ passed the exam were happy.|who|whose|where|whom|who làm chủ ngữ.
+The reason ___ she left is unknown.|why|when|where|who|why sau reason.
+My friend, ___ lives in Da Nang, is visiting me.|who|that|whom|whose|Mệnh đề không xác định không dùng that.
+Hanoi, ___ is the capital of Vietnam, is a big city.|which|that|who|where|Mệnh đề không xác định: which.
+The house ___ roof is red belongs to my uncle.|whose|which|who|where|whose + danh từ.
+Everything ___ he said was true.|that|who|whose|whom|Sau everything dùng that.
+The boy ___ I met yesterday is my cousin.|whom|whose|which|where|whom làm tân ngữ chỉ người.
+Is this the pen ___ you were looking for?|which|who|whose|where|which thay cho vật.
+She has two sisters, ___ are teachers.|both of whom|both of who|both of which|both whom|both of whom cho người.
+The shop ___ I bought this shirt is closed.|where|which|who|whose|where thay cho nơi chốn.
+Anyone ___ wants to join the club should sign here.|who|whom|whose|which|who làm chủ ngữ chỉ người.
+The film about ___ we talked was great.|which|who|whom|whose|Giới từ + which cho vật.
+The people ___ live in this area are friendly.|who|which|whose|where|who thay cho người.
+I have a friend ___ brother is a singer.|whose|who|which|whom|whose chỉ sở hữu.
+This is the best film ___ I have ever seen.|that|who|whose|where|Sau so sánh nhất dùng that.
+The woman ___ is wearing a red dress is my aunt.|who|whom|whose|which|who làm chủ ngữ.
+Do you know the man ___ is standing there?|who|whom|whose|which|who làm chủ ngữ.
+The hotel ___ we stayed was expensive.|where|which|whose|who|where thay cho nơi chốn.
+The man ___ car was stolen called the police.|whose|who|which|whom|whose + danh từ.
+Tom, ___ I met at the party, is a musician.|whom|whose|which|where|whom làm tân ngữ.
+The song ___ she sang was beautiful.|which|who|whose|where|which thay cho vật.
+The year ___ he was born was 2008.|when|where|who|whose|when thay cho thời gian.
+She bought a dress ___ was very expensive.|which|who|whose|where|which thay cho vật.
+The girl ___ next to me is my classmate.|sitting|who sitting|sit|sitted|Rút gọn mệnh đề quan hệ chủ động: V-ing.
+The books ___ in the library are old.|kept|keeping|keep|keeps|Rút gọn mệnh đề bị động: V3.
+The man ___ near the window is my father.|standing|who standing|stand|stands|Rút gọn: V-ing.
+That is the village ___ my grandparents live.|where|who|whose|whom|where thay cho nơi chốn.
+Mr Lam, ___ daughter is my classmate, is a lawyer.|whose|who|whom|which|whose chỉ sở hữu.
+All ___ glitters is not gold.|that|who|whose|where|Sau all dùng that.
+The first person ___ arrived was Nam.|who|whom|whose|where|who làm chủ ngữ.
+He gave me a gift, ___ surprised me.|which|who|whom|whose|which thay cho cả mệnh đề trước.
+The place ___ we had lunch was crowded.|where|who|whose|whom|where thay cho nơi chốn.
+@Reported speech
+She said, "I am tired." → She said that she ___ tired.|was|is|were|had been|Lùi thì: hiện tại → quá khứ.
+He said, "I will help you." → He said he ___ help me.|would|will|can|had|will → would.
+"I live in Hue," she said. → She said she ___ in Hue.|lived|lives|live|has lived|Hiện tại đơn → quá khứ đơn.
+"Where do you live?" he asked me. → He asked me where I ___.|lived|do live|live|did live|Câu hỏi gián tiếp: không đảo ngữ, lùi thì.
+"Did you finish?" she asked. → She asked ___ I had finished.|if|that|what|where|Yes/No question → if/whether.
+"Don't be late," the teacher said. → The teacher told us ___ late.|not to be|don't be|to not being|not be|Phủ định mệnh lệnh: not to V.
+"Open the window," he said to me. → He told me ___ the window.|to open|opened|open|opening|Mệnh lệnh: told + O + to V.
+"I have finished my work," Tom said. → Tom said that he ___ his work.|had finished|has finished|would finish|finishes|Hiện tại hoàn thành → quá khứ hoàn thành.
+"We are playing football now," they said. → They said they ___ football then.|were playing|are playing|play|had played|Hiện tại tiếp diễn → quá khứ tiếp diễn.
+"I saw him yesterday," she said. → She said she had seen him ___.|the day before|yesterday|tomorrow|next day|yesterday → the day before.
+"I'll come tomorrow," he said. → He said he would come ___.|the next day|tomorrow|yesterday|today|tomorrow → the next day.
+"Can you swim?" he asked her. → He asked her ___ swim.|if she could|can she|that she can|if can she|can → could; không đảo ngữ.
+"What are you doing?" she asked. → She asked me what I ___.|was doing|am doing|were doing|do|Lùi thì và đổi ngôi.
+"I must go now," he said. → He said he ___ go then.|had to|has to|will|have to|must → had to.
+She said, "I have never been to Paris." → She said she ___ been to Paris.|had never|has never|never|would never|Lùi thì: has/have → had.
+"Please sit down," the man said to us. → The man asked us ___ down.|to sit|sit|sat|sitting|asked + O + to V.
+"Why didn't you call me?" she asked him. → She asked him why he ___ her.|hadn't called|hasn't called|doesn't call|won't call|Quá khứ đơn → quá khứ hoàn thành.
+"I am going to travel next week," he said. → He said he ___ travel the following week.|was going to|is going to|will|goes to|am going to → was going to.
+"Are you happy?" Mum asked me. → Mum asked me ___ happy.|if I was|am I|that I am|if was I|Yes/No question → if + S + V lùi thì.
+"I don't know the answer," he said. → He said he ___ know the answer.|didn't|doesn't|hasn't|won't|Hiện tại đơn phủ định → didn't.
+"How old are you?" she asked me. → She asked me how old I ___.|was|am|were|will be|Lùi thì.
+He said to me, "You look tired." → He told me that I ___ tired.|looked|look|am looking|will look|Lùi thì.
+"Let's go swimming," he said. → He suggested ___ swimming.|going|to go|go|went|suggest + V-ing.
+"I'm sorry I'm late," she said. → She apologised ___ late.|for being|to be|being|for be|apologise for + V-ing.
+"You should see a doctor," he said to me. → He advised me ___ a doctor.|to see|seeing|see|saw|advise + O + to V.
+"I didn't take your pen," he said. → He denied ___ my pen.|taking|to take|take|took|deny + V-ing.
+"I'll lend you some money," he said. → He promised ___ me some money.|to lend|lending|lend|lent|promise + to V.
+"Would you like some tea?" she asked. → She offered ___ some tea.|me|to me|for me|I|offer + O + something.
+"Don't touch it!" she said to him. → She warned him ___ it.|not to touch|don't touch|to not touching|not touch|warn + O + not to V.
+"I think you are right," he said to me. → He said that he ___ I was right.|thought|thinks|is thinking|has thought|Lùi thì.
+"When will the train arrive?" he asked. → He asked when the train ___.|would arrive|will arrive|arrives|arrived|will → would.
+"It is raining," she said. → She said it ___.|was raining|is raining|rained|were raining|Hiện tại tiếp diễn → quá khứ tiếp diễn.
+"I've lost my keys," he said. → He said he ___ his keys.|had lost|has lost|would lose|loses|Hiện tại hoàn thành → quá khứ hoàn thành.
+"We went to Da Lat last summer," they said. → They said they ___ to Da Lat the previous summer.|had gone|have gone|go|will go|Quá khứ đơn → quá khứ hoàn thành.
+"Who is that man?" she asked. → She asked who that man ___.|was|is|were|be|Lùi thì.
+"Shut up!" he shouted to me. → He told me ___.|to shut up|shut up|shutting up|that shut up|told + O + to V.
+"I always get up early," she said. → She said she always ___ up early.|got|gets|has got|will get|Lùi thì.
+"Is it far?" he asked. → He asked ___ far.|if it was|was it|that it is|if is it|Câu hỏi Yes/No gián tiếp.
+"I'll call you tonight," she said. → She said she would call me ___.|that night|tonight|this night|every night|tonight → that night.
+"Where did you put my book?" he asked. → He asked me where I ___ his book.|had put|did put|have put|will put|Quá khứ đơn → quá khứ hoàn thành.
+@Fixed phrases
+We need to ___ a decision soon.|make|do|get|give|make a decision.
+She always ___ attention to the teacher.|pays|makes|does|takes|pay attention to.
+Let's ___ a break for ten minutes.|take|do|make|keep|take a break.
+He is looking forward ___ the holiday.|to|for|at|on|look forward to.
+I'm fed up ___ this weather.|with|about|at|on|be fed up with.
+She takes care ___ her little brother.|of|about|with|at|take care of.
+We should ___ our best to win.|do|make|take|get|do one's best.
+Please ___ me a favour.|do|make|take|have|do someone a favour.
+He's very good ___ playing chess.|at|in|on|with|be good at.
+It's about ___ to go home.|time|hour|moment|chance|It's about time + to V.
+They ___ a lot of money on clothes.|spend|use|take|cost|spend money on.
+It took me two hours ___ the report.|to finish|finishing|finish|for finish|It takes + O + time + to V.
+Mai is afraid ___ spiders.|of|from|about|at|be afraid of.
+The meeting was cancelled ___ the bad weather.|because of|because|although|so|because of + cụm danh từ.
+___ the rain, we went out.|Despite|Although|Because|However|Despite + cụm danh từ.
+I'd rather ___ at home tonight.|stay|to stay|staying|stayed|would rather + V.
+She was ___ tears when she heard the news.|in|on|with|by|in tears.
+We're running ___ time.|out of|off|away from|down|run out of.
+I'm sorry, I didn't do it ___ purpose.|on|by|with|at|on purpose.
+It's up ___ you to decide.|to|for|at|with|It's up to you.
+They arrived ___ the airport early.|at|in|to|on|arrive at + nơi nhỏ.
+He is famous ___ his paintings.|for|of|with|about|be famous for.
+She is married ___ a doctor.|to|with|by|for|be married to.
+He insisted ___ paying the bill.|on|in|to|at|insist on + V-ing.
+Thank you ___ your help.|for|about|to|of|thank you for.
+I'm interested ___ learning Japanese.|in|at|on|for|be interested in.
+We have been friends ___ ages.|for|since|during|from|for + khoảng thời gian.
+I'll call you as soon as I ___ home.|get|will get|got|am getting|Mệnh đề thời gian tương lai dùng hiện tại.
+___ all, I think you're right.|After|At|In|On|After all = rốt cuộc/dù sao.
+He ___ her a compliment on her dress.|paid|did|took|had|pay a compliment.
+___ the way, where is the bank?|By|On|In|At|By the way = nhân tiện.
+I prefer tea ___ coffee.|to|than|over|from|prefer A to B.
+She is very proud ___ her son.|of|in|with|at|be proud of.
+We should ___ a plan before starting.|make|do|take|get|make a plan.
+It's safe ___ say that online learning is useful.|to|for|in|at|It's safe to say...
+He was late, but ___ he was calm.|still|already|ever|never|still = vẫn.
+Mai is ___ of the best students in my class.|one|some|each|any|one of the + số nhiều.
+There is ___ a few days left before the exam.|only|none|nothing|neither|only a few.
+It is no ___ complaining; nothing will change.|use|help|need|value|It's no use + V-ing.
+I look forward to ___ you soon.|seeing|see|saw|seen|look forward to + V-ing.
